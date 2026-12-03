@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A browser-only presentation of 25 synthetic 4090 interface fixtures.">
+<title>4090 Rebuild · Interface Lab</title>
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./presentation.mjs"></script>
+</head>
+<body>
+<a class="skip" href="#title">Skip to interface</a>
+<header class="topbar"><div><p class="kicker">4090 REBUILD</p><strong>Interface Lab</strong></div><p class="badge">SYNTHETIC · BROWSER ONLY</p></header>
+<main>
+  <section aria-labelledby="title" class="intro">
+    <p class="kicker" id="slide">Interface presentation</p>
+    <h1 id="title">Loading mock interfaces…</h1>
+    <p id="description">Step through a scripted interaction and see its event receipt. The presentation doesn’t connect to real devices, accounts, or services.</p>
+  </section>
+  <nav class="navigation" aria-label="Presentation">
+    <div><label for="selector">Switch interface</label><select id="selector" disabled></select></div>
+    <div class="controls"><button type="button" id="prev" disabled>← Previous</button><button type="button" id="next" disabled>Next →</button></div>
+  </nav>
+  <div class="workspace">
+    <section class="panel" aria-labelledby="preview-title">
+      <h2 id="preview-title">Interface preview</h2>
+      <div class="specimen" id="specimen" aria-label="Synthetic interface preview"></div>
+      <label for="progress" id="progress-label">Fixture progress</label>
+      <progress id="progress" value="0" max="4" aria-labelledby="progress-label"></progress>
+      <p id="status" class="status" role="status"></p>
+      <div class="controls"><button type="button" id="step" disabled>Step</button><button type="button" id="play" disabled aria-pressed="false">Play</button><button type="button" id="reset" disabled>Reset</button></div>
+    </section>
+    <section class="panel" aria-labelledby="receipt-title">
+      <h2 id="receipt-title">Scenario &amp; receipt</h2>
+      <ol class="steps" id="steps"></ol>
+      <h3>Fixture activity</h3>
+      <ol class="events" id="events"></ol>
+      <p id="empty">No events yet. Select Step or Play.</p>
+    </section>
+  </div>
+  <footer>Illustrative mockups. No terminal input, uploads, API calls, or device actions. Reloading starts a fresh presentation session.</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,658 @@
+{
+  "schemaVersion": 1,
+  "interfaces": [
+    {
+      "id": "equalizer",
+      "title": "Equalizer operator console",
+      "layout": "terminal",
+      "steps": [
+        "Readiness check",
+        "Connect test display",
+        "Observe mock terminal",
+        "Capture result"
+      ],
+      "tiles": [
+        {
+          "label": "OPERATOR CONSOLE",
+          "value": "read-only reference"
+        },
+        {
+          "label": "DISPLAY",
+          "value": "synthetic desk"
+        },
+        {
+          "label": "DIFF",
+          "value": "fixture result"
+        }
+      ]
+    },
+    {
+      "id": "sofia",
+      "title": "Sofia machine and session desk",
+      "layout": "graph",
+      "steps": [
+        "Select fixture host",
+        "Open simulated session",
+        "Show readback",
+        "Close session"
+      ],
+      "tiles": [
+        {
+          "label": "Signal 01",
+          "value": "HOST A  simulated online"
+        },
+        {
+          "label": "Signal 02",
+          "value": "HOST B  awaiting session"
+        },
+        {
+          "label": "Signal 03",
+          "value": "VIEWER  read-only fixture"
+        },
+        {
+          "label": "Signal 04",
+          "value": "RECEIPT  local"
+        }
+      ]
+    },
+    {
+      "id": "promptport",
+      "title": "PromptPort build monitor",
+      "layout": "timeline",
+      "steps": [
+        "Queue fixture build",
+        "Compile mock package",
+        "Run checks",
+        "Open log preview"
+      ],
+      "tiles": [
+        {
+          "label": "QUEUE",
+          "value": "fixture build"
+        },
+        {
+          "label": "STAGES",
+          "value": "prepare, compile, check"
+        },
+        {
+          "label": "REPORT",
+          "value": "synthetic activity"
+        }
+      ]
+    },
+    {
+      "id": "roguevm",
+      "title": "RogueVM terminal workshop",
+      "layout": "terminal",
+      "steps": [
+        "Enter room",
+        "Inspect fixture",
+        "Run mock formula",
+        "Collect artifact"
+      ],
+      "tiles": [
+        {
+          "label": "Signal 01",
+          "value": "room: workshop-006"
+        },
+        {
+          "label": "Signal 02",
+          "value": "> inspect artifact"
+        },
+        {
+          "label": "Signal 03",
+          "value": "world state: fixture"
+        }
+      ]
+    },
+    {
+      "id": "chatgptdos",
+      "title": "ChatGPTDOS file console",
+      "layout": "terminal",
+      "steps": [
+        "Mount virtual volume",
+        "Open example document",
+        "Render preview",
+        "Record manifest"
+      ],
+      "tiles": [
+        {
+          "label": "Signal 01",
+          "value": "C:\\LAB> DIR"
+        },
+        {
+          "label": "Signal 02",
+          "value": "SPEC.TXT   1 KiB"
+        },
+        {
+          "label": "Signal 03",
+          "value": "STATE  virtual filesystem"
+        }
+      ]
+    },
+    {
+      "id": "rock",
+      "title": "ROCK catalog and release lab",
+      "layout": "catalog",
+      "steps": [
+        "Filter fixture catalog",
+        "Select sample",
+        "Validate metadata",
+        "Mark review ready"
+      ],
+      "tiles": [
+        {
+          "label": "ENGINE",
+          "value": "sample registry"
+        },
+        {
+          "label": "QUINE",
+          "value": "manifest"
+        },
+        {
+          "label": "RELEASE",
+          "value": "candidate status"
+        }
+      ]
+    },
+    {
+      "id": "link-suite",
+      "title": ".link cold-storage suite",
+      "layout": "media",
+      "steps": [
+        "Select sample asset",
+        "Resolve fake pointer",
+        "Buffer preview",
+        "Verify bytes"
+      ],
+      "tiles": [
+        {
+          "label": "POINTER",
+          "value": "archive-014.link"
+        },
+        {
+          "label": "PLAYER",
+          "value": "buffered preview"
+        },
+        {
+          "label": "INTEGRITY",
+          "value": "expected checksum"
+        }
+      ]
+    },
+    {
+      "id": "notebook-cinema",
+      "title": "DO IT notebook and cinema",
+      "layout": "editor",
+      "steps": [
+        "Open template",
+        "Change fixture vote",
+        "Switch to split view",
+        "Check rendered output"
+      ],
+      "tiles": [
+        {
+          "label": "VIDEO",
+          "value": "static sample frame"
+        },
+        {
+          "label": "NOTEBOOK",
+          "value": "session notes"
+        },
+        {
+          "label": "VOTE",
+          "value": "synthetic choices A and B"
+        },
+        {
+          "label": "RENDER",
+          "value": "display only"
+        }
+      ]
+    },
+    {
+      "id": "catalog-artifacts",
+      "title": "Catalog and artifact browser",
+      "layout": "catalog",
+      "steps": [
+        "Browse fixture index",
+        "Open artifact",
+        "Check provenance",
+        "Preview export"
+      ],
+      "tiles": [
+        {
+          "label": "FILTER",
+          "value": "all fixtures"
+        },
+        {
+          "label": "ASSET",
+          "value": "preview thumbnail"
+        },
+        {
+          "label": "ORIGIN",
+          "value": "local source"
+        },
+        {
+          "label": "EXPORT",
+          "value": "sandbox only"
+        }
+      ]
+    },
+    {
+      "id": "bots-dashboard",
+      "title": "Bot platform roadmap dashboard",
+      "layout": "graph",
+      "steps": [
+        "Open route matrix",
+        "Simulate task",
+        "Read evidence",
+        "Review outcome"
+      ],
+      "tiles": [
+        {
+          "label": "MODEL ROUTING",
+          "value": "fake"
+        },
+        {
+          "label": "MEDIA",
+          "value": "fixture adapters"
+        },
+        {
+          "label": "EVIDENCE",
+          "value": "trace exercise"
+        },
+        {
+          "label": "DEPLOYMENT",
+          "value": "disabled"
+        }
+      ]
+    },
+    {
+      "id": "tchatbot",
+      "title": "Tchatbot registry",
+      "layout": "catalog",
+      "steps": [
+        "Find sandbox agent",
+        "Add to fixture group",
+        "Run dry preview",
+        "Confirm audit record"
+      ],
+      "tiles": [
+        {
+          "label": "AGENT",
+          "value": "example invoices"
+        },
+        {
+          "label": "GROUP",
+          "value": "review bots"
+        },
+        {
+          "label": "ACTION",
+          "value": "dry-run only"
+        }
+      ]
+    },
+    {
+      "id": "main-loop",
+      "title": "Main Loop turn control",
+      "layout": "board",
+      "steps": [
+        "Draw turn card",
+        "Run local rule",
+        "Compare expected state",
+        "Write fixture snapshot"
+      ],
+      "tiles": [
+        {
+          "label": "DECKS",
+          "value": "three loaded"
+        },
+        {
+          "label": "CURRENT TURN",
+          "value": "resolve"
+        },
+        {
+          "label": "PAST",
+          "value": "snapshot 06"
+        }
+      ]
+    },
+    {
+      "id": "metagame",
+      "title": "MetaGame board",
+      "layout": "board",
+      "steps": [
+        "Draw sample entity",
+        "Place card on node",
+        "Resolve rule",
+        "Archive turn"
+      ],
+      "tiles": [
+        {
+          "label": "ENTITY",
+          "value": "sample card"
+        },
+        {
+          "label": "ACTIVE NODE",
+          "value": "lab"
+        },
+        {
+          "label": "DISCARD",
+          "value": "pending"
+        }
+      ]
+    },
+    {
+      "id": "container-lab",
+      "title": "Container workshop",
+      "layout": "graph",
+      "steps": [
+        "Select room",
+        "Load sample measurement",
+        "Compare expected value",
+        "Save run fixture"
+      ],
+      "tiles": [
+        {
+          "label": "C007",
+          "value": "fixture station"
+        },
+        {
+          "label": "MEASUREMENT",
+          "value": "expected"
+        },
+        {
+          "label": "VERIFIER",
+          "value": "local only"
+        }
+      ]
+    },
+    {
+      "id": "scheduler",
+      "title": "Scheduler observability",
+      "layout": "timeline",
+      "steps": [
+        "Start mock job",
+        "Hold heartbeat",
+        "Detect stall",
+        "Replay checkpoint"
+      ],
+      "tiles": [
+        {
+          "label": "WORKER 01",
+          "value": "scripted heartbeat"
+        },
+        {
+          "label": "WORKER 02",
+          "value": "synthetic standby"
+        },
+        {
+          "label": "OBSERVATION",
+          "value": "synthetic stall"
+        },
+        {
+          "label": "RECOVERY",
+          "value": "fixture checkpoint"
+        }
+      ]
+    },
+    {
+      "id": "instructions",
+      "title": "Agent instruction lab",
+      "layout": "media",
+      "steps": [
+        "Read example prompt",
+        "Apply local revision",
+        "Run fixture check",
+        "Show change receipt"
+      ],
+      "tiles": [
+        {
+          "label": "BASE",
+          "value": "example instruction"
+        },
+        {
+          "label": "REVISED",
+          "value": "scoped change"
+        },
+        {
+          "label": "CHECK",
+          "value": "expected behavior"
+        }
+      ]
+    },
+    {
+      "id": "operator-replay",
+      "title": "Operator replay console",
+      "layout": "timeline",
+      "steps": [
+        "Open sample trace",
+        "Step transcript",
+        "Inspect fake tool result",
+        "Compare final receipt"
+      ],
+      "tiles": [
+        {
+          "label": "TRACE",
+          "value": "synthetic-01"
+        },
+        {
+          "label": "TOOL EVENT",
+          "value": "no command executed"
+        },
+        {
+          "label": "OUTCOME",
+          "value": "compare receipt"
+        }
+      ]
+    },
+    {
+      "id": "benchmark",
+      "title": "Browser benchmark dashboard",
+      "layout": "graph",
+      "steps": [
+        "Select offline fixture",
+        "Replay scripted actions",
+        "Read measurements",
+        "Show result summary"
+      ],
+      "tiles": [
+        {
+          "label": "RUN",
+          "value": "fixture #04"
+        },
+        {
+          "label": "METRIC",
+          "value": "scripted latency"
+        },
+        {
+          "label": "REPLAY",
+          "value": "offline"
+        },
+        {
+          "label": "ASSERTION",
+          "value": "expected state"
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "title": "Conversation research dashboard",
+      "layout": "catalog",
+      "steps": [
+        "Load synthetic example",
+        "Check labeling rules",
+        "Compute toy metrics",
+        "Show limitations"
+      ],
+      "tiles": [
+        {
+          "label": "ITEM",
+          "value": "generated example"
+        },
+        {
+          "label": "LABEL",
+          "value": "synthetic annotation"
+        },
+        {
+          "label": "SUMMARY",
+          "value": "toy counts"
+        }
+      ]
+    },
+    {
+      "id": "guild",
+      "title": "Guild Workspaces and project room",
+      "layout": "board",
+      "steps": [
+        "Open sample workspace",
+        "Choose fixture role",
+        "Review local task",
+        "Record handoff"
+      ],
+      "tiles": [
+        {
+          "label": "SPACE",
+          "value": "fixture guild"
+        },
+        {
+          "label": "ROLE",
+          "value": "reviewer"
+        },
+        {
+          "label": "QUEUE",
+          "value": "one mock handoff"
+        }
+      ]
+    },
+    {
+      "id": "hardware",
+      "title": "AI lab hardware and topology",
+      "layout": "topology",
+      "steps": [
+        "Select sample station",
+        "Display mock link state",
+        "Read utilization",
+        "Reset inventory"
+      ],
+      "tiles": [
+        {
+          "label": "ROUTER",
+          "value": "mock entry"
+        },
+        {
+          "label": "SWITCH",
+          "value": "mock network"
+        },
+        {
+          "label": "COMPUTE",
+          "value": "sample GPU cluster"
+        },
+        {
+          "label": "DISPLAY",
+          "value": "fixture endpoint"
+        }
+      ]
+    },
+    {
+      "id": "fm-lab",
+      "title": "FM-Lab simulation mission panel",
+      "layout": "board",
+      "steps": [
+        "Select mission",
+        "Load synthetic resources",
+        "Advance phase",
+        "Review output"
+      ],
+      "tiles": [
+        {
+          "label": "MISSION",
+          "value": "synthetic"
+        },
+        {
+          "label": "PHASE",
+          "value": "rehearsal"
+        },
+        {
+          "label": "ASSETS",
+          "value": "mock inventory"
+        }
+      ]
+    },
+    {
+      "id": "owl",
+      "title": "OWL world and scene catalog",
+      "layout": "catalog",
+      "steps": [
+        "Choose fictional world",
+        "Open scene card",
+        "Preview variant",
+        "Pin selection"
+      ],
+      "tiles": [
+        {
+          "label": "WORLD",
+          "value": "ridge observatory"
+        },
+        {
+          "label": "SCENE",
+          "value": "illustrative backdrop"
+        },
+        {
+          "label": "VARIANT",
+          "value": "saved selection"
+        }
+      ]
+    },
+    {
+      "id": "multiverse",
+      "title": "Multiverse synthesis workbench",
+      "layout": "media",
+      "steps": [
+        "Open sample ensemble",
+        "Compare variants",
+        "Apply fixture selection",
+        "Record scene version"
+      ],
+      "tiles": [
+        {
+          "label": "VARIANT A",
+          "value": "storyboard"
+        },
+        {
+          "label": "VARIANT B",
+          "value": "storyboard"
+        },
+        {
+          "label": "COMPARE",
+          "value": "mock decision"
+        }
+      ]
+    },
+    {
+      "id": "mathematics",
+      "title": "Mathematical turn and kinematics panel",
+      "layout": "terminal",
+      "steps": [
+        "Load equation fixture",
+        "Advance calculation",
+        "Compare expected checksum",
+        "Save turn"
+      ],
+      "tiles": [
+        {
+          "label": "Signal 01",
+          "value": "EQ register: EQ-017"
+        },
+        {
+          "label": "Signal 02",
+          "value": "expected: fixture checksum"
+        },
+        {
+          "label": "Signal 03",
+          "value": "verification: deterministic run"
+        }
+      ]
+    }
+  ]
+}
