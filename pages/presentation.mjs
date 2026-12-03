@@ -2,7 +2,30 @@ import { createEngine } from './engine.mjs';
 const el = id => document.getElementById(id);
 const make = (tag, content) => Object.assign(document.createElement(tag), {textContent: content});
 const controls = ['step','play','reset','prev','next','selector'];
-let engine, active, timer;
+let engine, active, timer, grounding = {};
+const modes = new Set(['console','board','timeline','split','graph','gallery','blueprint','catalog']);
+function renderGrounding(app) {
+  const g = grounding[app.id];
+  const specimen = el('specimen');
+  specimen.dataset.mode = modes.has(g?.mode) ? g.mode : 'board';
+  const tone = /^#[0-9a-f]{6}$/i.test(g?.accent ?? '') ? g.accent : '#81e7bf';
+  specimen.setAttribute('style', `--cue:${tone}`);
+  el('relation').textContent = g?.relation ?? 'No public source note available.';
+  el('history').replaceChildren(...(g?.history ?? []).map(entry => {
+    const article = make('article','');
+    article.append(make('h3',entry.title),make('p',entry.summary));
+    return article;
+  }));
+  const asset = g?.image?.match(/^[a-z0-9-]+\.(?:webp|svg)$/)?.[0];
+  el('reference-link').hidden = !asset;
+  if (asset) {
+    const src = './reference/'+asset;
+    el('reference-link').href = src;
+    el('reference-image').src = src;
+    el('reference-image').alt = g.kind+' for '+app.title;
+  }
+  el('reference-note').textContent = asset ? `${g.kind}. ${g.note} Click to enlarge.` : 'No public visual reference available.';
+}
 function stop() {
   if (timer !== undefined) clearInterval(timer);
   timer = undefined;
@@ -18,11 +41,20 @@ function draw({app,index,total,step,events,complete}) {
   el('status').textContent = `${complete?'Complete':step?'In progress':'Ready'} · ${step} of ${app.steps.length} steps`;
   const specimen = el('specimen');
   specimen.dataset.layout = app.layout;
-  specimen.replaceChildren(...app.tiles.map((tile,i) => {
+  const g = grounding[app.id];
+  const tiles = g?.panels?.length === 4 ? g.panels : app.tiles;
+  specimen.replaceChildren(...tiles.map((tile,i) => {
     const d = make('div','');
     d.className = 'tile';
     d.dataset.active = String(step > i);
-    d.append(make('span',tile.label),make('strong',tile.value));
+    d.append(make('span',tile.label),make('strong',tile.phase && step < tile.phase ? app.steps[i] : tile.value));
+    if (i === 0) d.dataset.primary='true';
+    if (tile.phase) {
+      const label = step >= tile.phase ? 'Fixture reached' : 'Pending';
+      const status = make('small',label);
+      status.className = 'tile-state';
+      d.append(status);
+    }
     return d;
   }));
   el('steps').replaceChildren(...app.steps.map((label,i) => {
@@ -51,10 +83,18 @@ function navigate(id, writeHistory) {
     url.searchParams.set('app',active);
     history.pushState(null,'',url);
   }
+  renderGrounding(s.app);
   draw(s);
 }
 try {
-  const response = await fetch('./fixtures/interfaces.json');
+  const [response, sources] = await Promise.all([
+    fetch('./fixtures/interfaces.json'),
+    fetch('./fixtures/grounding.json').catch(() => null),
+  ]);
+  if (sources?.ok) {
+    const data = await sources.json().catch(() => null);
+    if (data?.schemaVersion === 1) grounding = data.records;
+  }
   if (!response.ok) throw new Error('Could not load fixture catalogue');
   const {schemaVersion,interfaces} = await response.json();
   if (schemaVersion !== 1) throw new Error('Unsupported fixture catalogue version');

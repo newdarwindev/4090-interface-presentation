@@ -49,7 +49,8 @@ function createHandler(catalog, {pagesRoot = pages, maxSessions = 256} = {}) {
     ['/engine.mjs', ['engine.mjs', 'text/javascript; charset=utf-8']],
     ['/presentation.mjs', ['presentation.mjs', 'text/javascript; charset=utf-8']],
     ['/style.css', ['style.css', 'text/css; charset=utf-8']],
-    ['/fixtures/interfaces.json', ['fixtures/interfaces.json', 'application/json; charset=utf-8']]
+    ['/fixtures/interfaces.json', ['fixtures/interfaces.json', 'application/json; charset=utf-8']],
+    ['/fixtures/grounding.json', ['fixtures/grounding.json', 'application/json; charset=utf-8']]
   ]);
 
   return async (req,res) => {
@@ -61,7 +62,9 @@ function createHandler(catalog, {pagesRoot = pages, maxSessions = 256} = {}) {
     }
     if (!req.url?.startsWith('/') || req.url.startsWith('//')) return response(res,400,{error:'bad URL'});
     const url = new URL(req.url, 'http://' + expected);
-    const asset = assets.get(url.pathname);
+    const reference = /^\/reference\/([a-z0-9-]+)\.(webp|svg)$/.exec(url.pathname);
+    const asset = assets.get(url.pathname) ?? (reference && apps.has(reference[1]) &&
+      [url.pathname.slice(1), reference[2]==='webp'?'image/webp':'image/svg+xml']);
     if (req.method === 'GET' && asset) {
       try {
         const [file,type] = asset;

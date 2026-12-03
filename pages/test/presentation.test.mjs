@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {test} from 'node:test';
 import {createEngine} from '../engine.mjs';
 
+const {records}=JSON.parse(await readFile(new URL('../fixtures/grounding.json',import.meta.url),'utf8'));
 const {interfaces,schemaVersion}=JSON.parse(await readFile(new URL('../fixtures/interfaces.json',import.meta.url),'utf8'));
 test('all 25 routes have safe presentation records and complete/reset independently',()=>{
   assert.equal(schemaVersion,1);
@@ -53,10 +54,16 @@ test('entry point renders deep links and clickable controls without a service AP
   globalThis.location={href:origin+'?app=scheduler'};
   globalThis.history={pushState:(_,__,url)=>{location.href=url.href;}};
   const browserEvents={};globalThis.addEventListener=(name,fn)=>{browserEvents[name]=fn;};
-  globalThis.fetch=async path=>{assert.equal(path,'./fixtures/interfaces.json');return {ok:true,json:async()=>({interfaces,schemaVersion})};};
+  globalThis.fetch=async path=>{
+    assert.ok(['./fixtures/interfaces.json','./fixtures/grounding.json'].includes(path));
+    return {ok:true,json:async()=>path.endsWith('/grounding.json')?{records,schemaVersion}:{interfaces,schemaVersion}};
+  };
   let tick;globalThis.setInterval=fn=>{tick=fn;return 1;};globalThis.clearInterval=()=>{tick=undefined;};
   await import('../presentation.mjs');
   assert.equal(get('title').textContent,'Scheduler observability');
+  assert.equal(get('reference-image').src,'./reference/'+records.scheduler.image);
+  assert.equal(get('history').children.length,records.scheduler.history.length);
+  assert.equal(get('specimen').dataset.mode,records.scheduler.mode);
   assert.equal(get('selector').children.length,25);
   assert.equal(get('progress').value,0);
   get('step').fire('click');
@@ -74,7 +81,22 @@ test('entry point renders deep links and clickable controls without a service AP
   assert.equal(get('progress').value,0);
   get('selector').fire('change','hardware');
   assert.equal(get('specimen').dataset.layout,'topology');
+  assert.equal(get('reference-link').href,'./reference/'+records.hardware.image);
+  assert.notEqual(get('history').children[0].children[0].textContent,records.scheduler.history[0].title);
   location.href=origin+'?app=notebook-cinema';
   browserEvents.popstate();
   assert.equal(get('specimen').dataset.layout,'editor');
+});
+
+test('all 25 interfaces have reviewed visual data and independently loadable images', async()=>{
+  assert.equal(Object.keys(records).length,25);
+  for(const [id,g] of Object.entries(records)){
+    assert.ok(interfaces.some(x=>x.id===id));
+    assert.ok(g.history.length>0);
+    assert.match(g.image,/^[a-z0-9-]+\.(svg|webp)$/);
+    assert.equal(g.panels.length,4);
+    assert.deepEqual(g.panels.map(p=>p.phase),[1,2,3,4]);
+    const bytes=await readFile(new URL('../reference/'+g.image,import.meta.url));
+    assert.ok(bytes.length>250);
+  }
 });
