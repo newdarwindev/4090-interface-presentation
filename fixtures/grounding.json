@@ -1,0 +1,978 @@
+{
+  "schemaVersion": 1,
+  "records": {
+    "equalizer": {
+      "mode": "console",
+      "accent": "#F01824",
+      "history": [
+        {
+          "title": "Design Equalizer4090 Ad",
+          "summary": "Touchscreen personal assistant with a command-line chat composer and a depicted computer-control capability."
+        }
+      ],
+      "image": "equalizer.webp",
+      "kind": "Original concept preview",
+      "note": "Source concept, not a screenshot of shipped functionality.",
+      "relation": "Concept cross-reference; no image-to-message provenance claim.",
+      "panels": [
+        {
+          "label": "Readiness",
+          "value": "Fixture ready · local preview",
+          "phase": 1
+        },
+        {
+          "label": "Test display",
+          "value": "Simulated display · linked",
+          "phase": 2
+        },
+        {
+          "label": "Operator terminal",
+          "value": "Ready for a mock request",
+          "phase": 3
+        },
+        {
+          "label": "Result receipt",
+          "value": "Preview captured · synthetic",
+          "phase": 4
+        }
+      ],
+      "designSource": "Reviewed interface chat proposal"
+    },
+    "sofia": {
+      "mode": "graph",
+      "accent": "#bc95ff",
+      "history": [
+        {
+          "title": "Sofia session desk",
+          "summary": "A dashboard design organizes machine inventory and simulated session state."
+        }
+      ],
+      "image": "sofia.webp",
+      "kind": "Original concept preview",
+      "note": "Source concept, not a screenshot of shipped functionality.",
+      "relation": "Concept cross-reference; no image-to-message provenance claim.",
+      "panels": [
+        {
+          "label": "Machine inventory",
+          "value": "Select fixture host",
+          "phase": 1
+        },
+        {
+          "label": "Session canvas",
+          "value": "Open simulated session",
+          "phase": 2
+        },
+        {
+          "label": "Fixture readback",
+          "value": "Show readback",
+          "phase": 3
+        },
+        {
+          "label": "Connection state",
+          "value": "Close session",
+          "phase": 4
+        }
+      ]
+    },
+    "promptport": {
+      "mode": "split",
+      "accent": "#7138D4",
+      "history": [
+        {
+          "title": "PromptPort build monitor",
+          "summary": "A mobile build-monitor concept presents CI phases, log previews, and a report card."
+        }
+      ],
+      "image": "promptport.webp",
+      "kind": "Original concept preview",
+      "note": "Source concept, not a screenshot of shipped functionality.",
+      "relation": "Concept cross-reference; no image-to-message provenance claim.",
+      "panels": [
+        {
+          "label": "Fixture Queue",
+          "value": "DEMO / sample package · waiting",
+          "phase": 1
+        },
+        {
+          "label": "Compile Stage",
+          "value": "MOCK PACKAGE · assembled",
+          "phase": 2
+        },
+        {
+          "label": "Check Status",
+          "value": "SYNTHETIC CHECKS · passed",
+          "phase": 3
+        },
+        {
+          "label": "Log Preview",
+          "value": "BUILD REPORT · local preview",
+          "phase": 4
+        }
+      ],
+      "designSource": "Reviewed interface chat proposal"
+    },
+    "roguevm": {
+      "mode": "split",
+      "accent": "#00D9FF",
+      "history": [
+        {
+          "title": "RogueVM terminal workshop",
+          "summary": "A fictional terminal workshop uses room cards, a scripted progression, and mock artifacts."
+        }
+      ],
+      "image": "roguevm.webp",
+      "kind": "Original concept preview",
+      "note": "Source concept, not a screenshot of shipped functionality.",
+      "relation": "Concept cross-reference; no image-to-message provenance claim.",
+      "panels": [
+        {
+          "label": "Workshop map",
+          "value": "4090 LAB • ROOM 006 • YOU ARE HERE",
+          "phase": 1
+        },
+        {
+          "label": "Quest board",
+          "value": "ENTER ROOM  →  INSPECT FIXTURE",
+          "phase": 2
+        },
+        {
+          "label": "Formula console",
+          "value": "MOCK FORMULA • FIXTURE RESULT READY",
+          "phase": 3
+        },
+        {
+          "label": "Artifact shelf",
+          "value": "LOCAL ARTIFACT • COLLECTED",
+          "phase": 4
+        }
+      ],
+      "designSource": "Reviewed interface chat proposal"
+    },
+    "chatgptdos": {
+      "mode": "split",
+      "accent": "#19F52A",
+      "history": [
+        {
+          "title": "Fictional DOS file console",
+          "summary": "A text console gives fictional volumes a visible file browser and an artifact preview."
+        }
+      ],
+      "image": "chatgptdos.svg",
+      "kind": "Redrawn reference",
+      "note": "Safe recreation of the fixture flow; original image is not published.",
+      "relation": "Concept cross-reference; no image-to-message provenance claim.",
+      "panels": [
+        {
+          "label": "Virtual disk",
+          "value": "CHATGPTDOS v1.0 · /W · volume mounted",
+          "phase": 1
+        },
+        {
+          "label": "File system",
+          "value": "/W  →  README.TXT · 1 KiB",
+          "phase": 2
+        },
+        {
+          "label": "Document preview",
+          "value": "README.TXT · text page · preview ready",
+          "phase": 3
+        },
+        {
+          "label": "Manifest receipt",
+          "value": "README.TXT · local fixture · recorded",
+          "phase": 4
+        }
+      ],
+      "designSource": "Reviewed interface chat proposal"
+    },
+    "rock": {
+      "mode": "catalog",
+      "accent": "#f0b757",
+      "history": [
+        {
+          "title": "ROCK library and releases",
+          "summary": "A release console organizes sample assets and evaluates a package manifest."
+        }
+      ],
+      "image": "rock.webp",
+      "kind": "Original concept preview",
+      "note": "Source concept, not a screenshot of shipped functionality.",
+      "relation": "Concept cross-reference; no image-to-message provenance claim.",
+      "panels": [
+        {
+          "label": "Release candidate",
+          "value": "Filter fixture catalog",
+          "phase": 1
+        },
+        {
+          "label": "Sample shelf",
+          "value": "Select sample",
+          "phase": 2
+        },
+        {
+          "label": "Metadata gate",
+          "value": "Validate metadata",
+          "phase": 3
+        },
+        {
+          "label": "Readiness panel",
+          "value": "Mark review ready",
+          "phase": 4
+        }
+      ]
+    },
+    "link-suite": {
+      "mode": "split",
+      "accent": "#168BFF",
+      "history": [
+        {
+          "title": "Cold-storage pointer mock",
+          "summary": "Sample asset, simulated pointer resolution, buffered preview, and integrity receipt. No real storage or deletion."
+        }
+      ],
+      "image": "link-suite.webp",
+      "kind": "Original concept preview",
+      "note": "Source concept, not a screenshot of shipped functionality.",
+      "relation": "Concept cross-reference; no image-to-message provenance claim.",
+      "panels": [
+        {
+          "label": "01 · Sample asset",
+          "value": "coldstore / sample-video.bin · archived",
+          "phase": 1
+        },
+        {
+          "label": "02 · Fake pointer",
+          "value": "sample-video.link → s3-coldstore fixture",
+          "phase": 2
+        },
+        {
+          "label": "03 · Buffer preview",
+          "value": "Buffered 256 MB / 4.0 GB · local preview",
+          "phase": 3
+        },
+        {
+          "label": "04 · Byte check",
+          "value": "Expected checksum · fixture verified",
+          "phase": 4
+        }
+      ],
+      "designSource": "Reviewed interface chat proposal"
+    },
+    "notebook-cinema": {
+      "mode": "split",
+      "accent": "#7B3FF2",
+      "history": [
+        {
+          "title": "Notebook and media workspace",
+          "summary": "A notebook UI design explored a split-screen media player, scored choices, and rendered results."
+        }
+      ],
+      "image": "notebook-cinema.webp",
+      "kind": "Original concept preview",
+      "note": "Source concept, not a screenshot of shipped functionality.",
+      "relation": "Concept cross-reference; no image-to-message provenance claim.",
+      "panels": [
+        {
+          "label": "Open template",
+          "value": "Notebook page 2 · code cell and sample chart ready",
+          "phase": 1
+        },
+        {
+          "label": "Change fixture vote",
+          "value": "Next best mission? · B selected · result bars updated",
+          "phase": 2
+        },
+        {
+          "label": "Switch to split view",
+          "value": "Notebook and illustrated video reader side by side",
+          "phase": 3
+        },
+        {
+          "label": "Check rendered output",
+          "value": "Rendered notebook chart and comic frame preview",
+          "phase": 4
+        }
+      ],
+      "designSource": "Reviewed interface chat proposal"
+    },
+    "catalog-artifacts": {
+      "mode": "catalog",
+      "accent": "#16CFF5",
+      "history": [
+        {
+          "title": "Summarize project manifest",
+          "summary": "Describe the project in a compressed, structured notation such as Hy/Lisp or symbolic instructions."
+        },
+        {
+          "title": "Create Spec Package",
+          "summary": "Convert a supplied spec into a repository scaffold, paper and presentation."
+        },
+        {
+          "title": "Analyze Prompt Formats",
+          "summary": "Choose useful output formats for supplied prompts and transform them into artifacts."
+        }
+      ],
+      "image": "catalog-artifacts.webp",
+      "kind": "Original concept preview",
+      "note": "Source concept, not a screenshot of shipped functionality.",
+      "relation": "Concept cross-reference; no image-to-message provenance claim.",
+      "panels": [
+        {
+          "label": "Fixture Index",
+          "value": "SAMPLE COLLECTION · 12 ITEMS · sort: recent",
+          "phase": 1
+        },
+        {
+          "label": "Selected Artifact",
+          "value": "Card set / edition 1.2 · JSON + YAML · preview ready",
+          "phase": 2
+        },
+        {
+          "label": "Provenance Check",
+          "value": "Catalog 1.2 · recipe 0.3 · inputs pinned · hash verified",
+          "phase": 3
+        },
+        {
+          "label": "Export Preview",
+          "value": "HTML book · local preview · review feedback available",
+          "phase": 4
+        }
+      ],
+      "designSource": "Reviewed interface chat proposal"
+    },
+    "bots-dashboard": {
+      "mode": "console",
+      "accent": "#00DDF5",
+      "history": [
+        {
+          "title": "Bot platform roadmap dashboard",
+          "summary": "Roadmap concept reduced to an inert route matrix, review steps, and evidence receipts."
+        }
+      ],
+      "image": "bots-dashboard.webp",
+      "kind": "Original concept preview",
+      "note": "Source concept, not a screenshot of shipped functionality.",
+      "relation": "Concept cross-reference; no image-to-message provenance claim.",
+      "panels": [
+        {
+          "label": "G1 · Route Matrix",
+          "value": "Fake model selection → bot orchestrator → fixture adapters",
+          "phase": 1
+        },
+        {
+          "label": "G2 · Simulated Task",
+          "value": "Synthetic request · execution rehearsed · deployment disabled",
+          "phase": 2
+        },
+        {
+          "label": "G4 · Evidence",
+          "value": "Reproducible fixture record · local trace summary",
+          "phase": 3
+        },
+        {
+          "label": "G6 · Review Outcome",
+          "value": "Verified fixture · reusable result · release not invoked",
+          "phase": 4
+        }
+      ],
+      "designSource": "Reviewed interface chat proposal"
+    },
+    "tchatbot": {
+      "mode": "catalog",
+      "accent": "#9B72FF",
+      "history": [
+        {
+          "title": "Bot catalog and grouping",
+          "summary": "Registry concept with sorting, grouping and dry previews; no real transactions."
+        }
+      ],
+      "image": "tchatbot.webp",
+      "kind": "Original concept preview",
+      "note": "Source concept, not a screenshot of shipped functionality.",
+      "relation": "Concept cross-reference; no image-to-message provenance claim.",
+      "panels": [
+        {
+          "label": "Sandbox agent",
+          "value": "BOT-SBX-014 · Example invoices · Ready for review",
+          "phase": 1
+        },
+        {
+          "label": "Fixture group",
+          "value": "Review bots · Agent staged in synthetic group",
+          "phase": 2
+        },
+        {
+          "label": "Dry preview",
+          "value": "Preview complete · No external action performed",
+          "phase": 3
+        },
+        {
+          "label": "Audit receipt",
+          "value": "Fixture record confirmed · Local sequence 004",
+          "phase": 4
+        }
+      ],
+      "designSource": "Reviewed interface chat proposal"
+    },
+    "main-loop": {
+      "mode": "split",
+      "accent": "#D8A83B",
+      "history": [
+        {
+          "title": "Created YAML Files",
+          "summary": "Turn-by-turn YAML state for the Main Loop; repeatable turn records."
+        },
+        {
+          "title": "Игровой цикл equations",
+          "summary": "Players implement and verify equations, then preserve them in numbered registers and draw the tabletop state."
+        },
+        {
+          "title": "Tabletop Board Package",
+          "summary": "Package the tabletop state and design assets over repeated turns."
+        },
+        {
+          "title": "Προεπισκόπηση αρχείων",
+          "summary": "Prototype individual Main Loop stations with diagrams, YAML, Ren’Py assets and executable checks, including transformer and interpreter workshop turns."
+        }
+      ],
+      "image": "main-loop.webp",
+      "kind": "Original concept preview",
+      "note": "Source concept, not a screenshot of shipped functionality.",
+      "relation": "Concept cross-reference; no image-to-message provenance claim.",
+      "panels": [
+        {
+          "label": "TURN CARD",
+          "value": "TURN 06 · CARD αβ · CONTAINER C05",
+          "phase": 1
+        },
+        {
+          "label": "LOCAL RULE",
+          "value": "Z1 2800 · Z2 3200 · Z3 3000 · Z4 3032 mm",
+          "phase": 2
+        },
+        {
+          "label": "EXPECTED STATE",
+          "value": "SUM 12032 mm · LENGTH PASS · KINEMATICS PENDING",
+          "phase": 3
+        },
+        {
+          "label": "FIXTURE SNAPSHOT",
+          "value": "TURN 06 · C05 · VERIFIED FIXTURE · LOCAL",
+          "phase": 4
+        }
+      ],
+      "designSource": "Reviewed interface chat proposal"
+    },
+    "metagame": {
+      "mode": "board",
+      "accent": "#6B35E8",
+      "history": [
+        {
+          "title": "Describe MetaGame Flow",
+          "summary": "Specifies decks, current and past turn areas, discard, and a repeatable game loop."
+        },
+        {
+          "title": "Simulate tabletop game",
+          "summary": "Play a card-driven game with a Mermaid graph, state snapshots and repeated board illustrations."
+        }
+      ],
+      "image": "metagame.webp",
+      "kind": "Original concept preview",
+      "note": "Source concept, not a screenshot of shipped functionality.",
+      "relation": "Concept cross-reference; no image-to-message provenance claim.",
+      "panels": [
+        {
+          "label": "Draw Entity",
+          "value": "E5a · Triple Junction · simple",
+          "phase": 1
+        },
+        {
+          "label": "Place on Node",
+          "value": "Sample card → Lab node",
+          "phase": 2
+        },
+        {
+          "label": "Resolve Rule",
+          "value": "Three typed inputs → Scene",
+          "phase": 3
+        },
+        {
+          "label": "Archive Turn",
+          "value": "Turn XIX filed · discard unchanged",
+          "phase": 4
+        }
+      ],
+      "designSource": "Reviewed interface chat proposal"
+    },
+    "container-lab": {
+      "mode": "blueprint",
+      "accent": "#335D88",
+      "history": [
+        {
+          "title": "Προεπισκόπηση αρχείων",
+          "summary": "Prototype individual Main Loop stations with diagrams, YAML, Ren’Py assets and executable checks, including transformer and interpreter workshop turns."
+        },
+        {
+          "title": "Tabletop Board Package",
+          "summary": "Package the tabletop state and design assets over repeated turns."
+        }
+      ],
+      "image": "container-lab.svg",
+      "kind": "Redrawn reference",
+      "note": "Safe recreation of the fixture flow; original image is not published.",
+      "relation": "Concept cross-reference; no image-to-message provenance claim.",
+      "panels": [
+        {
+          "label": "01 · Room selected",
+          "value": "C007 plan · Entry / I-O → NL Parser → Test Cell → Repair Gate → Operators",
+          "phase": 1
+        },
+        {
+          "label": "02 · Sample measurement",
+          "value": "Interior example · L 12,032 × W 2,352 × H 2,395 mm",
+          "phase": 2
+        },
+        {
+          "label": "03 · Expected value",
+          "value": "Zone sum · 1,832 + 2,000 + 2,800 + 2,400 + 3,000 = 12,032 mm · MATCH",
+          "phase": 3
+        },
+        {
+          "label": "04 · Run fixture saved",
+          "value": "Local fixture receipt · C007 · synthetic sample",
+          "phase": 4
+        }
+      ],
+      "designSource": "Reviewed interface chat proposal"
+    },
+    "scheduler": {
+      "mode": "timeline",
+      "accent": "#16D9F2",
+      "history": [
+        {
+          "title": "Mermaid workflow rewrite",
+          "summary": "Play specific resilience and observability turns: recovery, safe simulation, event integrity, OCR and watchdogs."
+        }
+      ],
+      "image": "scheduler.webp",
+      "kind": "Original concept preview",
+      "note": "Source concept, not a screenshot of shipped functionality.",
+      "relation": "Concept cross-reference; no image-to-message provenance claim.",
+      "panels": [
+        {
+          "label": "Mock job",
+          "value": "Worker W1 ready · sample task queued",
+          "phase": 1
+        },
+        {
+          "label": "Heartbeat",
+          "value": "W1 heartbeat held · W2 remains online",
+          "phase": 2
+        },
+        {
+          "label": "Stall detected",
+          "value": "Timeout simulated · W1 marked unavailable",
+          "phase": 3
+        },
+        {
+          "label": "Checkpoint replay",
+          "value": "Sample checkpoint accepted · event replay verified",
+          "phase": 4
+        }
+      ],
+      "designSource": "Reviewed interface chat proposal"
+    },
+    "instructions": {
+      "mode": "board",
+      "accent": "#c3a0ff",
+      "history": [
+        {
+          "title": "Operator replay design",
+          "summary": "The concept illustrated reviewing a scripted conversation trace, recorded steps, and receipts; no commands are executed by the demo."
+        },
+        {
+          "title": "Create Spec Package",
+          "summary": "Convert a supplied spec into a repository scaffold, paper and presentation."
+        }
+      ],
+      "image": "instructions.webp",
+      "kind": "Original concept preview",
+      "note": "Source concept, not a screenshot of shipped functionality.",
+      "relation": "Concept cross-reference; no image-to-message provenance claim.",
+      "panels": [
+        {
+          "label": "Instruction index",
+          "value": "Read example prompt",
+          "phase": 1
+        },
+        {
+          "label": "Fixture scope",
+          "value": "Apply local revision",
+          "phase": 2
+        },
+        {
+          "label": "Diff review",
+          "value": "Run fixture check",
+          "phase": 3
+        },
+        {
+          "label": "Verification receipt",
+          "value": "Show change receipt",
+          "phase": 4
+        }
+      ]
+    },
+    "operator-replay": {
+      "mode": "console",
+      "accent": "#39D9FF",
+      "history": [
+        {
+          "title": "Operator replay design",
+          "summary": "The concept illustrated reviewing a scripted conversation trace, recorded steps, and receipts; no commands are executed by the demo."
+        }
+      ],
+      "image": "operator-replay.svg",
+      "kind": "Redrawn reference",
+      "note": "Safe recreation of the fixture flow; original image is not published.",
+      "relation": "Concept cross-reference; no image-to-message provenance claim.",
+      "panels": [
+        {
+          "label": "Replay timeline",
+          "value": "SAMPLE TRACE · synthetic-01 · events 1–4 · marker at sample trace",
+          "phase": 1
+        },
+        {
+          "label": "Transcript steps",
+          "value": "TRANSCRIPT · step 02 selected · prior step complete · next step ready",
+          "phase": 2
+        },
+        {
+          "label": "Fake tool result",
+          "value": "TOOL RESULT · simulated lookup · fixture value: example-17 · execution disabled",
+          "phase": 3
+        },
+        {
+          "label": "Final receipt comparison",
+          "value": "RECEIPT · expected matches observed · synthetic verification complete",
+          "phase": 4
+        }
+      ],
+      "designSource": "Reviewed interface chat proposal"
+    },
+    "benchmark": {
+      "mode": "console",
+      "accent": "#32F06B",
+      "history": [
+        {
+          "title": "Mermaid workflow rewrite",
+          "summary": "Play specific resilience and observability turns: recovery, safe simulation, event integrity, OCR and watchdogs."
+        }
+      ],
+      "image": "benchmark.svg",
+      "kind": "Redrawn reference",
+      "note": "Safe recreation of the fixture flow; original image is not published.",
+      "relation": "Thematic grounding; exact source not established.",
+      "panels": [
+        {
+          "label": "Select offline fixture",
+          "value": "FIXTURE 04  •  browser scenario selected  •  local sample",
+          "phase": 1
+        },
+        {
+          "label": "Replay scripted actions",
+          "value": "REPLAY  •  4 synthetic actions  •  offline",
+          "phase": 2
+        },
+        {
+          "label": "Read measurements",
+          "value": "LATENCY  240 ms   |   ACTIONS  4   |   STATE  verified",
+          "phase": 3
+        },
+        {
+          "label": "Show result summary",
+          "value": "RESULT  PASS   •   4 / 4 checks   •   summary ready",
+          "phase": 4
+        }
+      ],
+      "designSource": "Reviewed interface chat proposal"
+    },
+    "research": {
+      "mode": "split",
+      "accent": "#F2298F",
+      "history": [
+        {
+          "title": "Synthetic research dashboard",
+          "summary": "A research concept explored sample labels, summary metrics, and reporting limitations. The public demo uses invented rows only."
+        }
+      ],
+      "image": "research.svg",
+      "kind": "Redrawn reference",
+      "note": "Safe recreation of the fixture flow; original image is not published.",
+      "relation": "Concept cross-reference; no image-to-message provenance claim.",
+      "panels": [
+        {
+          "label": "01 · Synthetic example",
+          "value": "A fictional three-turn dialogue shown as compact chat bubbles inside a clean white card with a violet outline.",
+          "phase": 1
+        },
+        {
+          "label": "02 · Labeling rules",
+          "value": "A checklist card with green ticks for consent, safety, persona consistency, and synthetic-only labeling.",
+          "phase": 2
+        },
+        {
+          "label": "03 · Toy evaluation",
+          "value": "Small bar and score cards for invented counts and sample metrics, with pink-to-cyan fills and a clear toy-data caption.",
+          "phase": 3
+        },
+        {
+          "label": "04 · Scope & limits",
+          "value": "A yellow note-style card listing fictional coverage gaps and a prominent reminder that results are illustrative.",
+          "phase": 4
+        }
+      ],
+      "designSource": "Reviewed interface chat proposal"
+    },
+    "guild": {
+      "mode": "graph",
+      "accent": "#81c8ed",
+      "history": [
+        {
+          "title": "Create Spec Package",
+          "summary": "Convert a supplied spec into a repository scaffold, paper and presentation."
+        },
+        {
+          "title": "Bot platform roadmap dashboard",
+          "summary": "Roadmap concept reduced to an inert route matrix, review steps, and evidence receipts."
+        }
+      ],
+      "image": "guild.webp",
+      "kind": "Original concept preview",
+      "note": "Source concept, not a screenshot of shipped functionality.",
+      "relation": "Thematic grounding; exact source not established.",
+      "panels": [
+        {
+          "label": "Project rooms",
+          "value": "Open sample workspace",
+          "phase": 1
+        },
+        {
+          "label": "Workspace map",
+          "value": "Choose fixture role",
+          "phase": 2
+        },
+        {
+          "label": "Fixture action",
+          "value": "Review local task",
+          "phase": 3
+        },
+        {
+          "label": "Session status",
+          "value": "Record handoff",
+          "phase": 4
+        }
+      ]
+    },
+    "hardware": {
+      "mode": "graph",
+      "accent": "#9A6BFF",
+      "history": [
+        {
+          "title": "Lab topology visualization",
+          "summary": "The design connects sample workstations and a GPU cluster in an inventory view. Hardware counts describe a concept, not an installed fleet."
+        }
+      ],
+      "image": "hardware.webp",
+      "kind": "Original concept preview",
+      "note": "Source concept, not a screenshot of shipped functionality.",
+      "relation": "Concept cross-reference; no image-to-message provenance claim.",
+      "panels": [
+        {
+          "label": "Station",
+          "value": "WS-1 · fixture selected",
+          "phase": 1
+        },
+        {
+          "label": "Link state",
+          "value": "Switch ↔ GPU rack · simulated 10 GbE",
+          "phase": 2
+        },
+        {
+          "label": "Utilization",
+          "value": "GPU slots · 6 of 16 active (synthetic)",
+          "phase": 3
+        },
+        {
+          "label": "Inventory",
+          "value": "4 workstations · 16 GPU slots · baseline restored",
+          "phase": 4
+        }
+      ],
+      "designSource": "Reviewed interface chat proposal"
+    },
+    "fm-lab": {
+      "mode": "split",
+      "accent": "#35C8FF",
+      "history": [
+        {
+          "title": "Προεπισκόπηση αρχείων",
+          "summary": "Prototype individual Main Loop stations with diagrams, YAML, Ren’Py assets and executable checks, including transformer and interpreter workshop turns."
+        },
+        {
+          "title": "Technical storyboard panels",
+          "summary": "Illustrative storyboard source. No specific operational functionality is reproduced here."
+        }
+      ],
+      "image": "fm-lab.svg",
+      "kind": "Redrawn reference",
+      "note": "Safe recreation of the fixture flow; original image is not published.",
+      "relation": "Thematic grounding; exact source not established.",
+      "panels": [
+        {
+          "label": "Mission Select",
+          "value": "Ridge survey · synthetic rehearsal",
+          "phase": 1
+        },
+        {
+          "label": "Resource Kit",
+          "value": "Sample rover and sensor pack · staged",
+          "phase": 2
+        },
+        {
+          "label": "Field Phase",
+          "value": "Navigate → collect → analyze · rehearsal telemetry",
+          "phase": 3
+        },
+        {
+          "label": "Run Results",
+          "value": "Coverage 92% · samples 18 · report ready (fixture)",
+          "phase": 4
+        }
+      ],
+      "designSource": "Reviewed interface chat proposal"
+    },
+    "owl": {
+      "mode": "gallery",
+      "accent": "#E8C98A",
+      "history": [
+        {
+          "title": "Draw Owl Scenes",
+          "summary": "Visual world-building and scene variations for OWL."
+        }
+      ],
+      "image": "owl.webp",
+      "kind": "Original concept preview",
+      "note": "Source concept, not a screenshot of shipped functionality.",
+      "relation": "Concept cross-reference; no image-to-message provenance claim.",
+      "panels": [
+        {
+          "label": "01 · World atlas",
+          "value": "Three sample worlds · illustrated atlas",
+          "phase": 1
+        },
+        {
+          "label": "02 · Scene folio",
+          "value": "Ridge observatory · scenic folio",
+          "phase": 2
+        },
+        {
+          "label": "03 · Variant proof",
+          "value": "Variant B · gold preview frame",
+          "phase": 3
+        },
+        {
+          "label": "04 · Pinned folio",
+          "value": "Ridge observatory · pinned",
+          "phase": 4
+        }
+      ],
+      "designSource": "Reviewed interface chat proposal"
+    },
+    "multiverse": {
+      "mode": "split",
+      "accent": "#35F28B",
+      "history": [
+        {
+          "title": "Create Image Presentation",
+          "summary": "Collect the last image from every project chat, with LaTeX transition slides tied to adjacent images."
+        },
+        {
+          "title": "Summarize project manifest",
+          "summary": "Describe the project in a compressed, structured notation such as Hy/Lisp or symbolic instructions."
+        },
+        {
+          "title": "Technical storyboard panels",
+          "summary": "Illustrative storyboard source. No specific operational functionality is reproduced here."
+        }
+      ],
+      "image": "multiverse.svg",
+      "kind": "Redrawn reference",
+      "note": "Safe recreation of the fixture flow; original image is not published.",
+      "relation": "Thematic grounding; exact source not established.",
+      "panels": [
+        {
+          "label": "Ensemble / systems ready",
+          "value": "Six simulated services · example worlds staged",
+          "phase": 1
+        },
+        {
+          "label": "Worlds / compare variants",
+          "value": "Terra · Ocean · Desert · Neo City",
+          "phase": 2
+        },
+        {
+          "label": "Selection / fixture applied",
+          "value": "Terra + Ocean · ready to record",
+          "phase": 3
+        },
+        {
+          "label": "Recent activity / scene version",
+          "value": "Scene v1.0 · local fixture receipt",
+          "phase": 4
+        }
+      ],
+      "designSource": "Reviewed interface chat proposal"
+    },
+    "mathematics": {
+      "mode": "blueprint",
+      "accent": "#D9A52B",
+      "history": [
+        {
+          "title": "Игровой цикл equations",
+          "summary": "Players implement and verify equations, then preserve them in numbered registers and draw the tabletop state."
+        },
+        {
+          "title": "Mermaid workflow rewrite",
+          "summary": "Play specific resilience and observability turns: recovery, safe simulation, event integrity, OCR and watchdogs."
+        }
+      ],
+      "image": "mathematics.webp",
+      "kind": "Original concept preview",
+      "note": "Source concept, not a screenshot of shipped functionality.",
+      "relation": "Concept cross-reference; no image-to-message provenance claim.",
+      "panels": [
+        {
+          "label": "Load Equation Fixture",
+          "value": "EQ-017 · x–z linkage · sample loaded",
+          "phase": 1
+        },
+        {
+          "label": "Advance Calculation",
+          "value": "Trajectory profile · s(u), v(u), a(u), j(u)",
+          "phase": 2
+        },
+        {
+          "label": "Compare Expected Checksum",
+          "value": "Fixture checksum · match status",
+          "phase": 3
+        },
+        {
+          "label": "Save Turn",
+          "value": "Turn 11 · fixture saved",
+          "phase": 4
+        }
+      ],
+      "designSource": "Reviewed interface chat proposal"
+    }
+  }
+}
