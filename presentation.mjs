@@ -2,7 +2,22 @@ import { createEngine } from './engine.mjs';
 const el = id => document.getElementById(id);
 const make = (tag, content) => Object.assign(document.createElement(tag), {textContent: content});
 const controls = ['step','play','reset','prev','next','selector'];
-let engine, active, timer, grounding = {};
+let engine, active, timer, grounding = {}, rebuild = {};
+function renderRebuild(app) {
+  const entries = Array.isArray(rebuild[app.id]) ? rebuild[app.id] : [];
+  const figures = entries.flatMap(({file,caption,width,height}) => {
+    const safe = typeof file === 'string' && /^[a-z0-9-]+\.webp$/.test(file);
+    if (!safe || typeof caption !== 'string' || !Number.isInteger(width) || !Number.isInteger(height) || width < 1 || height < 1) return [];
+    const src = './rebuild-assets/'+file;
+    const figure = make('figure','');
+    const link = Object.assign(make('a',''), {href: src, target:'_blank', rel:'noopener'});
+    link.append(Object.assign(make('img',''),{src, alt:caption, width, height, loading:'lazy', decoding:'async'}));
+    figure.append(link, make('figcaption',caption));
+    return [figure];
+  });
+  el('rebuild-references').hidden = figures.length === 0;
+  el('rebuild-images').replaceChildren(...figures);
+}
 const modes = new Set(['console','board','timeline','split','graph','gallery','blueprint','catalog']);
 function renderGrounding(app) {
   const g = grounding[app.id];
@@ -84,16 +99,22 @@ function navigate(id, writeHistory) {
     history.pushState(null,'',url);
   }
   renderGrounding(s.app);
+  renderRebuild(s.app);
   draw(s);
 }
 try {
-  const [response, sources] = await Promise.all([
+  const [response, sources, artifacts] = await Promise.all([
     fetch('./fixtures/interfaces.json'),
     fetch('./fixtures/grounding.json').catch(() => null),
+    fetch('./fixtures/rebuild-assets.json').catch(() => null),
   ]);
   if (sources?.ok) {
     const data = await sources.json().catch(() => null);
     if (data?.schemaVersion === 1) grounding = data.records;
+  }
+  if (artifacts?.ok) {
+    const data = await artifacts.json().catch(() => null);
+    if (data?.schemaVersion === 1 && data.records) rebuild = data.records;
   }
   if (!response.ok) throw new Error('Could not load fixture catalogue');
   const {schemaVersion,interfaces} = await response.json();
