@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "records": {
+    "equalizer": [
+      {
+        "file": "equalizer-1.webp",
+        "caption": "“Put your next click in words” campaign art",
+        "width": 933,
+        "height": 1400
+      }
+    ],
+    "sofia": [
+      {
+        "file": "sofia-1.webp",
+        "caption": "Sofia multi-device control room concept",
+        "width": 1400,
+        "height": 788
+      }
+    ],
+    "chatgptdos": [
+      {
+        "file": "chatgptdos-1.webp",
+        "caption": "ChatGPTDOS retro interface concept",
+        "width": 1400,
+        "height": 933
+      }
+    ],
+    "bots-dashboard": [
+      {
+        "file": "bots-dashboard-1.webp",
+        "caption": "Bot platform stages and verification concept",
+        "width": 1400,
+        "height": 788
+      }
+    ],
+    "tchatbot": [
+      {
+        "file": "tchatbot-1.webp",
+        "caption": "Tchatbot business-catalog architecture concept",
+        "width": 1400,
+        "height": 788
+      }
+    ],
+    "main-loop": [
+      {
+        "file": "main-loop-1.webp",
+        "caption": "Main Loop C04 integration board",
+        "width": 1400,
+        "height": 788
+      }
+    ],
+    "metagame": [
+      {
+        "file": "metagame-1.webp",
+        "caption": "MetaGame turn XVIII state board",
+        "width": 1400,
+        "height": 933
+      }
+    ],
+    "container-lab": [
+      {
+        "file": "container-lab-1.webp",
+        "caption": "Container Lab C05 workshop concept",
+        "width": 1400,
+        "height": 788
+      }
+    ],
+    "scheduler": [
+      {
+        "file": "scheduler-1.webp",
+        "caption": "Scheduler simulation board, turn T016",
+        "width": 1400,
+        "height": 788
+      }
+    ],
+    "operator-replay": [
+      {
+        "file": "operator-replay-1.webp",
+        "caption": "Operator replay dashboard concept",
+        "width": 1400,
+        "height": 788
+      }
+    ],
+    "benchmark": [
+      {
+        "file": "benchmark-1.webp",
+        "caption": "Benchmark browser-navigation dashboard concept",
+        "width": 1400,
+        "height": 788
+      }
+    ],
+    "fm-lab": [
+      {
+        "file": "fm-lab-1.webp",
+        "caption": "FM-Lab v4.2 project storyboard",
+        "width": 1400,
+        "height": 790
+      }
+    ],
+    "owl": [
+      {
+        "file": "owl-1.webp",
+        "caption": "OWL world catalogue concept",
+        "width": 1400,
+        "height": 933
+      }
+    ],
+    "multiverse": [
+      {
+        "file": "multiverse-1.webp",
+        "caption": "Multiverse team-workspace concept",
+        "width": 1400,
+        "height": 788
+      }
+    ],
+    "mathematics": [
+      {
+        "file": "mathematics-1.webp",
+        "caption": "Mathematics global-minimum board, turn 16",
+        "width": 1400,
+        "height": 788
+      }
+    ]
+  }
+}

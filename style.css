@@ -57,3 +57,16 @@ progress{display:block;width:100%;accent-color:var(--mint);height:.65rem;border:
 .specimen[data-mode=gallery] .tile:nth-child(2){background:linear-gradient(145deg,#223049,#3f6264 60%,#7f6947)}
 .specimen[data-mode=gallery] .tile:nth-child(3){background:linear-gradient(145deg,#252347,#3e4a77 60%,#a07776)}
 .specimen[data-mode=graph] .tile[data-primary=true]{grid-column:1/-1}
+
+.artifact-jump,.artifact-card a{color:var(--blue);text-underline-offset:.24em}
+.artifact-jump{display:inline-block;padding:.35rem 0}
+.rebuild-references{margin-top:1.15rem;padding-top:.9rem;border-top:1px solid var(--stroke)}
+.rebuild-references h3{margin:0}
+.rebuild-references img{aspect-ratio:auto}
+#rebuild-images{display:grid;gap:1rem}
+.artifact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:1rem;align-items:start}
+.artifact-card{min-width:0}
+.artifact-card figure{margin:0}
+.artifact-card img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:contain;background:#080e17;border:1px solid var(--stroke);border-radius:.45rem}
+.artifact-card figcaption{margin:.65rem 0}
+.artifact-card h2{margin:.2rem 0 .65rem}
