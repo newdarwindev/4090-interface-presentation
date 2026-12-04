@@ -1,0 +1,1083 @@
+{
+  "schemaVersion": 1,
+  "scenes": [
+    {
+      "number": 1,
+      "sourcePage": 1,
+      "family": "equalizer",
+      "title": "Equalizer’s four-step workflow",
+      "brief": "The four boxes beneath the terminal separate describing a task from planning it, running it, and receiving the result.",
+      "transition": "The next poster puts a concrete request in the terminal so you can see what the first step sounds like.",
+      "actions": [
+        "Describe the report request",
+        "Preview the four-step plan",
+        "Generate a mock report",
+        "Open the result receipt"
+      ]
+    },
+    {
+      "number": 2,
+      "sourcePage": 3,
+      "family": "equalizer",
+      "title": "One request in the terminal",
+      "brief": "The poster pairs a typed request with a report filename. The terminal gives the broad promise of a “next click” a visible endpoint.",
+      "transition": "The next Equalizer image keeps the tabletop terminal and changes the emphasis to the person giving the instruction.",
+      "actions": [
+        "Select the workspace summary request",
+        "Review the requested file",
+        "Simulate export",
+        "Show report.pdf in the result"
+      ]
+    },
+    {
+      "number": 3,
+      "sourcePage": 5,
+      "family": "equalizer",
+      "title": "A personal computer as the workspace",
+      "brief": "The small terminal sits beside the user. The headline explicitly places the requested work on the user’s PCs and Macs.",
+      "transition": "The next workspace view opens up that small display and shows the kinds of actions an operator can request.",
+      "actions": [
+        "Select the demo Mac or PC",
+        "Inspect allowed workspace",
+        "Queue the example job",
+        "Read workspace receipt"
+      ]
+    },
+    {
+      "number": 4,
+      "sourcePage": 7,
+      "family": "equalizer",
+      "title": "Actions behind the prompt",
+      "brief": "Below the central prompt, a row of actions includes writing code, working with files, and running a build.",
+      "transition": "The operator dashboard arranges similar actions into a sequence and shows how far a job has progressed.",
+      "actions": [
+        "Select code, files, or build",
+        "Inspect available action",
+        "Simulate the selected action",
+        "Compare before and after"
+      ]
+    },
+    {
+      "number": 5,
+      "sourcePage": 9,
+      "family": "equalizer",
+      "title": "A job has an observable state",
+      "brief": "The job checklist sits beside the terminal, above a workflow that ends in a result. An operator can see both the request and its progress.",
+      "transition": "Sofia widens the view to the desktops and channels through which an operator reaches a machine.",
+      "actions": [
+        "Queue an example report",
+        "Advance the job checklist",
+        "Complete the simulated job",
+        "Verify the result is visible"
+      ]
+    },
+    {
+      "number": 6,
+      "sourcePage": 11,
+      "family": "sofia",
+      "title": "Sofia’s channels",
+      "brief": "Sofia’s architecture diagram places the orchestrator between input channels and tools. The desktop previews above show examples of what those channels can display.",
+      "transition": "The session desk presents those desktops alongside individual sessions and fleet status.",
+      "actions": [
+        "Select an input channel",
+        "Route its fixture to the orchestrator",
+        "Preview the simulated desktop",
+        "Trace the route"
+      ]
+    },
+    {
+      "number": 7,
+      "sourcePage": 13,
+      "family": "sofia",
+      "title": "Sessions and machines",
+      "brief": "The session list occupies the left side of the desk. Screen previews fill the center, with a separate fleet panel on the right.",
+      "transition": "The next Sofia view pairs the monitoring display with the hardware inventory and system architecture beneath it.",
+      "actions": [
+        "Select a session",
+        "Read its desktop preview",
+        "Compare machine availability",
+        "Pin the session receipt"
+      ]
+    },
+    {
+      "number": 8,
+      "sourcePage": 15,
+      "family": "sofia",
+      "title": "The machines beneath a session",
+      "brief": "Sofia’s lower panels name hardware and diagram the system beneath the live session tiles.",
+      "transition": "The lab floor plan makes the hardware arrangement visible, with four workstations around a shared cluster.",
+      "actions": [
+        "Select a session tile",
+        "Identify the mock host",
+        "Trace hardware dependencies",
+        "Read the host mapping"
+      ]
+    },
+    {
+      "number": 9,
+      "sourcePage": 17,
+      "family": "hardware",
+      "title": "Four stations and a shared cluster",
+      "brief": "The floor plan labels individual workstations around a central GPU cluster. A topology strip below traces their connections.",
+      "transition": "The Creative Al Mega Lab view adds the production work that uses this equipment.",
+      "actions": [
+        "Select a workstation",
+        "Highlight its cluster link",
+        "Trace a simulated allocation",
+        "Show the topology route"
+      ]
+    },
+    {
+      "number": 10,
+      "sourcePage": 19,
+      "family": "hardware",
+      "title": "Production inside the lab",
+      "brief": "The v10.0 dashboard places a production pipeline beneath the lab panorama, alongside the hardware and agent panels.",
+      "transition": "The v11.0 view keeps the same lab in view and updates its equipment inventory.",
+      "actions": [
+        "Select a lab production job",
+        "Route it through a station",
+        "Produce a sample artifact",
+        "Read pipeline evidence"
+      ]
+    },
+    {
+      "number": 11,
+      "sourcePage": 21,
+      "family": "hardware",
+      "title": "The v11.0 inventory",
+      "brief": "The inventory beside the panorama displays a total of 118. Below it, a plan view locates equipment in the room.",
+      "transition": "Project 4090 brings that same inventory into a project dashboard with goals and targets.",
+      "actions": [
+        "Open equipment inventory",
+        "Select one equipment group",
+        "Locate the group on the plan",
+        "Reconcile the sample count"
+      ]
+    },
+    {
+      "number": 12,
+      "sourcePage": 23,
+      "family": "hardware",
+      "title": "Project 4090’s work plan",
+      "brief": "The dashboard places its goals beside the lab and gives the roadmap, weekly targets, and next actions separate panels below.",
+      "transition": "PromptPort narrows the focus to one build and the checks that take it through delivery.",
+      "actions": [
+        "Open lab goals",
+        "Select a weekly target",
+        "Stage a proposed action",
+        "Check roadmap status"
+      ]
+    },
+    {
+      "number": 13,
+      "sourcePage": 25,
+      "family": "promptport",
+      "title": "PromptPort’s build path",
+      "brief": "The build monitor shares the page with an architecture diagram. Across the bottom, the CI/CD workflow lays out the stages of delivery.",
+      "transition": "The next PromptPort view gives more space to the iPad running that workflow.",
+      "actions": [
+        "Select the example iPad project",
+        "Trace the CI build stages",
+        "Simulate an artifact build",
+        "Open the delivery receipt"
+      ]
+    },
+    {
+      "number": 14,
+      "sourcePage": 27,
+      "family": "promptport",
+      "title": "A build on the iPad",
+      "brief": "The tablet shows a workflow, its steps, and build output. A separate architecture panel explains the components behind the display.",
+      "transition": "ChatGPTDOS also documents a software environment, beginning with its repository and recorded terminal sessions.",
+      "actions": [
+        "Open the tablet workflow",
+        "Step through the build log",
+        "Preview the packaged demo",
+        "Check the output panel"
+      ]
+    },
+    {
+      "number": 15,
+      "sourcePage": 29,
+      "family": "chatgptdos",
+      "title": "The ChatGPTDOS repository",
+      "brief": "The repository tree sits beside a README whose recording tiles preview terminal sessions. It introduces the project through files and examples.",
+      "transition": "The retro overview brings the file hierarchy and command list onto the same page as the demos.",
+      "actions": [
+        "Inspect the virtual repository",
+        "Open its mock README",
+        "Play the terminal sample",
+        "Read the example file tree"
+      ]
+    },
+    {
+      "number": 16,
+      "sourcePage": 31,
+      "family": "chatgptdos",
+      "title": "Files and commands",
+      "brief": "The file-system and core-command panels sit side by side above the demo recordings. They show how a user navigates the environment.",
+      "transition": "The README poster gives the command set and a sample session more room.",
+      "actions": [
+        "Select a virtual directory",
+        "List the fixture files",
+        "Open an allowed example",
+        "Read back the selected path"
+      ]
+    },
+    {
+      "number": 17,
+      "sourcePage": 33,
+      "family": "chatgptdos",
+      "title": "A session in the README",
+      "brief": "The lower row pairs available commands with a quick start and an example session. The recordings above show those commands in use.",
+      "transition": "The full ChatGPTDOS console adds the path a command follows through the system.",
+      "actions": [
+        "Choose a README quick start",
+        "Step through a sample session",
+        "Show the resulting file list",
+        "Compare with the documented example"
+      ]
+    },
+    {
+      "number": 18,
+      "sourcePage": 35,
+      "family": "chatgptdos",
+      "title": "The command pipeline",
+      "brief": "A terminal example and a disk-format diagram sit beside the command pipeline. Together they connect a typed command to the virtual disk.",
+      "transition": "RogueVM retains the terminal and adds a world map where work takes place.",
+      "actions": [
+        "Load an example command",
+        "Parse against the fixture grammar",
+        "Apply an in-memory file change",
+        "Verify the virtual disk entry"
+      ]
+    },
+    {
+      "number": 19,
+      "sourcePage": 37,
+      "family": "roguevm",
+      "title": "RogueVM’s terminal world",
+      "brief": "A world map anchors the left side of the terminal. LaTeX tools and a PDF preview show a document taking shape inside that world.",
+      "transition": "The next RogueVM view changes the artifact in the preview to a robot arm and its equations.",
+      "actions": [
+        "Choose a world room",
+        "Read the room log",
+        "Render a sample LaTeX artifact",
+        "Show the result in the preview"
+      ]
+    },
+    {
+      "number": 20,
+      "sourcePage": 39,
+      "family": "roguevm",
+      "title": "An artifact beside its equations",
+      "brief": "The upper-right preview pairs a robot arm with a technical drawing and a matrix. The room log keeps the activity tied to a location.",
+      "transition": "The following research platform uses the same preview area for a running game.",
+      "actions": [
+        "Open the artifact room",
+        "Select a technical drawing",
+        "Pair it with the fixture matrix",
+        "Record the room and preview"
+      ]
+    },
+    {
+      "number": 21,
+      "sourcePage": 41,
+      "family": "roguevm",
+      "title": "A game in the preview pane",
+      "brief": "A DOOM scene fills the preview. Media thumbnails underneath place it beside robotics and other work in the same environment.",
+      "transition": "The production lab expands that media strip into a storyboard and adds release checks.",
+      "actions": [
+        "Select a game thumbnail",
+        "Open the simulated preview",
+        "Switch to the robotics thumbnail",
+        "Confirm the pane changed"
+      ]
+    },
+    {
+      "number": 22,
+      "sourcePage": 43,
+      "family": "roguevm",
+      "title": "RogueVM’s production view",
+      "brief": "A storyboard runs beneath the media preview, while the build-check panel tracks progress toward a release.",
+      "transition": "ROCK gives the playable demos their own dashboard, with build output and reproduction checks alongside them.",
+      "actions": [
+        "Select the production storyboard",
+        "Advance the build checklist",
+        "Inspect the preview state",
+        "Record the release hold or pass"
+      ]
+    },
+    {
+      "number": 23,
+      "sourcePage": 45,
+      "family": "rock",
+      "title": "ROCK’s demo lab",
+      "brief": "The game tiles sit beside the agent swarm and system flow. Below, the terminal and code output document the demo build.",
+      "transition": "The next ROCK dashboard gives the reproduction result and release roadmap more prominence.",
+      "actions": [
+        "Choose a demo title",
+        "Inspect the fixture build flow",
+        "Preview the terminal and game panel",
+        "Record the demo evidence"
+      ]
+    },
+    {
+      "number": 24,
+      "sourcePage": 47,
+      "family": "rock",
+      "title": "A reproducible demo",
+      "brief": "The green self-reproduction result appears under the architecture diagram. A roadmap lists the remaining steps toward a public release.",
+      "transition": "The release-candidate view turns that goal into a checklist and a proof panel.",
+      "actions": [
+        "Select a pinned input",
+        "Simulate output generation",
+        "Compare the two fixture digests",
+        "Mark reproduction matched or mismatched"
+      ]
+    },
+    {
+      "number": 25,
+      "sourcePage": 49,
+      "family": "rock",
+      "title": "Release evidence",
+      "brief": "The release-candidate checklist sits beside the quine proof. The generated-artifacts panel lists outputs that accompany the release.",
+      "transition": "The .link Suite takes up the storage question by showing how a small pointer can refer to a stored asset.",
+      "actions": [
+        "Review the candidate checklist",
+        "Inspect the sample proof",
+        "List packaged output types",
+        "Record a simulated release decision"
+      ]
+    },
+    {
+      "number": 26,
+      "sourcePage": 51,
+      "family": "link-suite",
+      "title": "Four repositories share an asset",
+      "brief": "The four repository panels span cold storage, a linked file system, video playback, and a cloud workspace. The workflow below connects their roles.",
+      "transition": "The next view keeps those repositories in place and shows the command-line and playback surfaces beneath them.",
+      "actions": [
+        "Select a synthetic source asset",
+        "Trace the storage and link roles",
+        "Route to an example client",
+        "Show the four-repository map"
+      ]
+    },
+    {
+      "number": 27,
+      "sourcePage": 53,
+      "family": "link-suite",
+      "title": "A link in use",
+      "brief": "A terminal, mounted files, and a video player illustrate what each repository contributes. The common link contract appears below.",
+      "transition": "The suite overview follows one asset through the shared architecture in its central diagram.",
+      "actions": [
+        "Open an example .link",
+        "Resolve its mock object",
+        "Preview a fixture clip",
+        "Check playback state and storage ref"
+      ]
+    },
+    {
+      "number": 28,
+      "sourcePage": 55,
+      "family": "link-suite",
+      "title": "One contract across repositories",
+      "brief": "Arrows in the center connect a source asset, storage, and clients. Four repository descriptions above explain who handles each part.",
+      "transition": "The catalog-to-artifact design shows how a source becomes a versioned catalog entry and keeps its identity through rendering.",
+      "actions": [
+        "Select a link contract revision",
+        "Map producer and consumer fields",
+        "Check a fixture field mismatch",
+        "Show the contract verdict"
+      ]
+    },
+    {
+      "number": 29,
+      "sourcePage": 57,
+      "family": "catalog-artifacts",
+      "title": "The versioned catalog",
+      "brief": "Sources feed a synchronization step and a versioned catalog. Recipes and renderers sit downstream of that catalog.",
+      "transition": "The next blueprint breaks those downstream responsibilities into modules, from batch rendering to review.",
+      "actions": [
+        "Choose a synthetic source",
+        "Stage an index change",
+        "Create a fixture catalog revision",
+        "Read the recorded revision"
+      ]
+    },
+    {
+      "number": 30,
+      "sourcePage": 59,
+      "family": "catalog-artifacts",
+      "title": "Rendering and review modules",
+      "brief": "A strip of illustrated outputs crosses the center of the blueprint. Nearby panels describe rendering, review, and publication recipes.",
+      "transition": "The next platform view gives individual transformation recipes a larger place in the workflow.",
+      "actions": [
+        "Select a rendering path",
+        "Generate a sample preview",
+        "Record review disposition",
+        "Mark preview publishable or held"
+      ]
+    },
+    {
+      "number": 31,
+      "sourcePage": 61,
+      "family": "catalog-artifacts",
+      "title": "A recipe for each output",
+      "brief": "The transformation-recipes panel sits above a comic-generation system. The illustrated assets show why one catalog needs several rendering paths.",
+      "transition": "Notebook Cinema gives that relationship a user-facing form, with a notebook template and a rendered comic on the same page.",
+      "actions": [
+        "Choose a catalog input",
+        "Select the output recipe",
+        "Generate a mock render record",
+        "Compare output format and source"
+      ]
+    },
+    {
+      "number": 32,
+      "sourcePage": 63,
+      "family": "notebook-cinema",
+      "title": "The notebook and its rendered page",
+      "brief": "Notebook Cinema pairs an authoring flow with comic panels under the DO IT manifesto. The notebook and its visible output can be read together.",
+      "transition": "Turn 007 broadens the set of outputs by placing a paper beside a comic and a game.",
+      "actions": [
+        "Open a notebook cell",
+        "Select a visual recipe",
+        "Render a sample page",
+        "Compare the editor and preview"
+      ]
+    },
+    {
+      "number": 33,
+      "sourcePage": 65,
+      "family": "notebook-cinema",
+      "title": "One mission, several formats",
+      "brief": "The Turn 007 board gives a paper, a comic, and a game their own preview windows. Its output matrix lists the formats the team is preparing.",
+      "transition": "Turn 008 picks up those outputs at the point where the team tests, evaluates, and publishes them.",
+      "actions": [
+        "Select an output format",
+        "Prepare a synthetic mission artifact",
+        "Preview paper, comic, or game output",
+        "Check the output matrix"
+      ]
+    },
+    {
+      "number": 34,
+      "sourcePage": 67,
+      "family": "notebook-cinema",
+      "title": "Publication on the mission board",
+      "brief": "Test, Eval, and Publish occupy the center of Turn 008. A checklist on the right tracks the published outputs.",
+      "transition": "Turn 012 returns to the team table to compare the worlds that its synthesis work produces.",
+      "actions": [
+        "Select the simulated publish mission",
+        "Run fixture checks",
+        "Inspect the evidence list",
+        "Record a mock publish receipt"
+      ]
+    },
+    {
+      "number": 35,
+      "sourcePage": 69,
+      "family": "multiverse",
+      "title": "Comparing worlds",
+      "brief": "The Turn 012 board places fictional world previews beside its synthesis diagram. Landscape thumbnails give the team visible alternatives to compare.",
+      "transition": "A second view of the same turn replaces the thumbnails with a closer look at synthesis activity and the team’s next cycle.",
+      "actions": [
+        "Select two fictional world alternatives",
+        "Compare their fixture traits",
+        "Choose a candidate synthesis",
+        "Record the selected world"
+      ]
+    },
+    {
+      "number": 36,
+      "sourcePage": 71,
+      "family": "multiverse",
+      "title": "Work after synthesis",
+      "brief": "The board records synthesis activity and puts the next cycle in the lower-right panel. The team shares a single view of what comes next.",
+      "transition": "Turn 016 keeps the team setting but shifts attention to community activity and agent responsibilities.",
+      "actions": [
+        "Open the synthesis record",
+        "Review the resulting change",
+        "Stage the next cycle",
+        "Add its task to the board"
+      ]
+    },
+    {
+      "number": 37,
+      "sourcePage": 73,
+      "family": "guild",
+      "title": "A shared project room",
+      "brief": "The Turn 016 board puts team goals beside community activity, risks, and next turns. Everyone at the table can refer to the same plan.",
+      "transition": "Guild Workspaces formalizes that arrangement with named roles, a workspace portal, and a data model.",
+      "actions": [
+        "Open the shared room board",
+        "Select a team goal",
+        "Review its sample risk and owner",
+        "Mark the next proposed turn"
+      ]
+    },
+    {
+      "number": 38,
+      "sourcePage": 75,
+      "family": "guild",
+      "title": "Roles in Guild Workspaces",
+      "brief": "The technical panel puts system architecture above the web portal and data model. Its user-flow list starts with Discord and account linking.",
+      "transition": "The implementation plan lays out the same journey as a sequence of screens and services.",
+      "actions": [
+        "Select a mock workspace role",
+        "Inspect its permissions",
+        "Preview the allowed portal view",
+        "Check a denied route example"
+      ]
+    },
+    {
+      "number": 39,
+      "sourcePage": 77,
+      "family": "guild",
+      "title": "The path through a workspace",
+      "brief": "The service flow runs across the top. Below it, user-flow and portal panels describe how someone joins and navigates a workspace.",
+      "transition": "The roadmap assigns phases and acceptance criteria to that implementation work.",
+      "actions": [
+        "Start a mock onboarding flow",
+        "Select identity link state",
+        "Open the portal view",
+        "Verify workspace admission"
+      ]
+    },
+    {
+      "number": 40,
+      "sourcePage": 79,
+      "family": "guild",
+      "title": "Guild’s delivery phases",
+      "brief": "A colored phase strip runs above the end-to-end data flow. The acceptance criteria and deliverables underneath define what the project expects to finish.",
+      "transition": "Tchatbot’s catalog gives a concrete example of a software deliverable. Each business action has a corresponding chatbot.",
+      "actions": [
+        "Select a delivery phase",
+        "Inspect its dependencies",
+        "Check fixture acceptance criteria",
+        "Record the phase disposition"
+      ]
+    },
+    {
+      "number": 41,
+      "sourcePage": 81,
+      "family": "tchatbot",
+      "title": "Business actions as catalog entries",
+      "brief": "The Tchatbot overview breaks 10,000 chatbots into families, contexts, and operations. Its examples show how the catalog names each action.",
+      "transition": "The next view brings the catalog table forward so an individual entry and its execution path are easier to inspect.",
+      "actions": [
+        "Filter business-action families",
+        "Select an example operation",
+        "Inspect its synthetic record",
+        "Open the action receipt"
+      ]
+    },
+    {
+      "number": 42,
+      "sourcePage": 83,
+      "family": "tchatbot",
+      "title": "A row in the Tchatbot catalog",
+      "brief": "The table lists bots alongside a detail pane for the selected entry. The execution-flow strip below traces how a selected bot runs.",
+      "transition": "The purple Tchatbot console opens one entry and displays the artifacts attached to it.",
+      "actions": [
+        "Select a registry row",
+        "Inspect its configuration fields",
+        "Simulate the catalogued action",
+        "Read the resulting receipt"
+      ]
+    },
+    {
+      "number": 43,
+      "sourcePage": 85,
+      "family": "tchatbot",
+      "title": "Artifacts attached to a bot",
+      "brief": "The selected bot sits between the searchable catalog and a list of artifacts. Its action and supporting material can be read side by side.",
+      "transition": "The next chapter switches from a business action to a fictional dialogue and persona.",
+      "actions": [
+        "Choose a mock bot",
+        "Inspect the attached examples",
+        "Open a fixture artifact",
+        "Verify its association"
+      ]
+    },
+    {
+      "number": 44,
+      "sourcePage": 87,
+      "family": "research",
+      "title": "Personas as research inputs",
+      "brief": "A fictional persona card sits beside a scripted dialogue example. No real conversations are used.",
+      "transition": "The next research overview follows those inputs through a data-flow diagram and validation results.",
+      "actions": [
+        "Choose a fictional persona",
+        "Review its synthetic attributes",
+        "Inspect a scripted dialogue card",
+        "Check that it is labeled fictional"
+      ]
+    },
+    {
+      "number": 45,
+      "sourcePage": 89,
+      "family": "research",
+      "title": "A dialogue’s path through the dataset",
+      "brief": "A generated dialogue moves through a mock catalog and a validation panel. No messages are collected.",
+      "transition": "Version 2.0 revisits the pipeline alongside an expanded persona library and explicit evaluation criteria.",
+      "actions": [
+        "Select a generated dialogue",
+        "Apply a fixture transformation",
+        "Add a synthetic catalogue entry",
+        "Check its provenance label"
+      ]
+    },
+    {
+      "number": 46,
+      "sourcePage": 91,
+      "family": "research",
+      "title": "The v2.0 evaluation plan",
+      "brief": "The toy pipeline pairs fictional inputs with proposed scoring criteria. The published mock does not use real personal data.",
+      "transition": "Version 2.1 brings the data sources and dataset statistics into the same numbered sequence.",
+      "actions": [
+        "Select an evaluation case",
+        "Choose a declared scoring dimension",
+        "Run a toy comparison",
+        "Record mock evaluation evidence"
+      ]
+    },
+    {
+      "number": 47,
+      "sourcePage": 93,
+      "family": "research",
+      "title": "Dataset evidence in v2.1",
+      "brief": "The report panel summarizes a fictional dataset split and example quality targets. These are not measured results.",
+      "transition": "BOT ROADMAP applies the same concern for evidence to software changes, pairing test results with the change under review.",
+      "actions": [
+        "Inspect the synthetic dataset split",
+        "Select a fixture quality check",
+        "Review toy outcomes against target",
+        "Label figures illustrative"
+      ]
+    },
+    {
+      "number": 48,
+      "sourcePage": 95,
+      "family": "bots-dashboard",
+      "title": "Evidence on the bot roadmap",
+      "brief": "The overview pairs “Test & Verify” with “Metrics & Evidence.” A phase strip below shows where verification fits in the proposed delivery plan.",
+      "transition": "The illustrated roadmap opens up the architecture behind that plan and gives examples of the outputs it would produce.",
+      "actions": [
+        "Open roadmap evidence stage",
+        "Choose a synthetic check",
+        "Inspect a fixture metric",
+        "Mark the stage reviewed"
+      ]
+    },
+    {
+      "number": 49,
+      "sourcePage": 97,
+      "family": "bots-dashboard",
+      "title": "Architecture behind the roadmap",
+      "brief": "The orchestrator occupies the center of the architecture panel. The adjacent evidence panel illustrates outputs such as documents and app builds.",
+      "transition": "The next roadmap puts those outputs beside the implementation phases, making the relationship easier to follow.",
+      "actions": [
+        "Select an orchestrator node",
+        "Trace input and output boundaries",
+        "Preview a sample build artifact",
+        "Show the mock evidence trail"
+      ]
+    },
+    {
+      "number": 50,
+      "sourcePage": 99,
+      "family": "bots-dashboard",
+      "title": "An output for each change",
+      "brief": "Examples of evidence sit to the right of the architecture, above the roadmap. They show the kinds of material a reviewer could open after a change.",
+      "transition": "The engineering view enumerates the capabilities needed to produce and check those outputs.",
+      "actions": [
+        "Select a proposed change",
+        "Choose its output type",
+        "Create an example receipt",
+        "Validate the change-to-output link"
+      ]
+    },
+    {
+      "number": 51,
+      "sourcePage": 101,
+      "family": "bots-dashboard",
+      "title": "The engineering platform",
+      "brief": "A capability list sits beside the bot orchestrator. The right column pairs sample outputs with a self-modification check.",
+      "transition": "The 4090 Edition connects those platform capabilities to a specific hardware and repository plan.",
+      "actions": [
+        "Choose a capability tile",
+        "Inspect the simulated effect boundary",
+        "Compare allowed and held cases",
+        "Record fixture guard outcome"
+      ]
+    },
+    {
+      "number": 52,
+      "sourcePage": 103,
+      "family": "bots-dashboard",
+      "title": "The 4090 deployment plan",
+      "brief": "The core-repositories panel and architecture diagram share the upper row with a 4090 hardware stack. The roadmap below orders the planned work.",
+      "transition": "The next dashboard compares two simulated runs and records their differences.",
+      "actions": [
+        "Open the deployment plan",
+        "Select a work item",
+        "Inspect its mocked prerequisites",
+        "Record readiness without deploying"
+      ]
+    },
+    {
+      "number": 53,
+      "sourcePage": 105,
+      "family": "benchmark",
+      "title": "Two runs for comparison",
+      "brief": "The dashboard places Mock Run and Live Run beside a difference panel. An evidence ledger below collects the corresponding records.",
+      "transition": "Iteration 06 turns those records into regression checks within an autonomous development loop.",
+      "actions": [
+        "Choose two simulated runs",
+        "Compare fixture results",
+        "Inspect the discrepancy rows",
+        "Record both evidence references"
+      ]
+    },
+    {
+      "number": 54,
+      "sourcePage": 107,
+      "family": "instructions",
+      "title": "Regression checks in the loop",
+      "brief": "An architecture strip places verification inside the development loop. The run board and evidence artifacts below show the work under review.",
+      "transition": "The replay console lets a reviewer revisit one point in a run and inspect the differences between branches.",
+      "actions": [
+        "Open the mock regression board",
+        "Select a change candidate",
+        "Execute a synthetic regression case",
+        "Record the test receipt"
+      ]
+    },
+    {
+      "number": 55,
+      "sourcePage": 109,
+      "family": "operator-replay",
+      "title": "A trace can be replayed",
+      "brief": "The timeline marks a selected execution step. Branch comparison, code diff, and verification panels explain what happened at that point.",
+      "transition": "The instruction lab uses that kind of comparison to examine how a revision to an agent's instructions changes its behavior.",
+      "actions": [
+        "Select an execution step",
+        "Inspect the branch comparison",
+        "Read the synthetic verification note",
+        "Return to the replay cursor"
+      ]
+    },
+    {
+      "number": 56,
+      "sourcePage": 111,
+      "family": "instructions",
+      "title": "A change to the agent’s instructions",
+      "brief": "The instruction pipeline is followed by an AGENTS.md diff and a conversation replay. The evaluation panel shows where a fictional before-and-after comparison would appear.",
+      "transition": "The browser benchmark evaluates a visible task, pairing a replay of the actions with the result.",
+      "actions": [
+        "Load a fictional instruction diff",
+        "Preview its sample replay",
+        "Compare toy before and after results",
+        "Record evaluation without changing instructions"
+      ]
+    },
+    {
+      "number": 57,
+      "sourcePage": 113,
+      "family": "benchmark",
+      "title": "Evidence for a browser task",
+      "brief": "A browser playback sits beside an execution trace and evaluation result. The benchmark summary gives the individual run a comparison point.",
+      "transition": "The next mockup moves from one browser task to a simulated desktop session.",
+      "actions": [
+        "Select the synthetic browser task",
+        "Step through the recorded playback",
+        "Compare result against the expected check",
+        "Read the fixture benchmark receipt"
+      ]
+    },
+    {
+      "number": 58,
+      "sourcePage": 115,
+      "family": "sofia",
+      "title": "A task on a virtual desktop",
+      "brief": "The desktop preview shows the running task. Above it, the architecture and active-desktop list identify the environment that hosts it.",
+      "transition": "The scheduler simulation makes resource allocation itself the subject of a turn.",
+      "actions": [
+        "Choose a mock desktop session",
+        "Identify its assigned environment",
+        "Open the synthetic desktop preview",
+        "Check session-to-host mapping"
+      ]
+    },
+    {
+      "number": 59,
+      "sourcePage": 117,
+      "family": "scheduler",
+      "title": "Scheduling a simulated job",
+      "brief": "Turn T016 organizes allocation, failure injection, and recovery into separate stages. The execution timeline records when they happen.",
+      "transition": "Turn T017 adds worker heartbeats and a watchdog so a stalled job can be detected during the run.",
+      "actions": [
+        "Queue a synthetic job",
+        "Allocate the mock worker",
+        "Simulate a worker failure",
+        "Recover the fixture job"
+      ]
+    },
+    {
+      "number": 60,
+      "sourcePage": 119,
+      "family": "scheduler",
+      "title": "Detecting a stalled worker",
+      "brief": "The Heartbeats and Stall Detection panels show how the simulation notices an unresponsive worker. Recovery follows in the next panel.",
+      "transition": "The C03 workshop stays with Main Loop’s resource planning and shows where a robotic arm fits on the assembly floor.",
+      "actions": [
+        "Start mock heartbeats",
+        "Advance synthetic time",
+        "Flag the unresponsive worker",
+        "Verify bounded recovery"
+      ]
+    },
+    {
+      "number": 61,
+      "sourcePage": 121,
+      "family": "container-lab",
+      "title": "The C03 assembly bay",
+      "brief": "The cutaway centers the robotic assembly bay. A floor plan and arm diagram to its right locate the equipment used in this turn.",
+      "transition": "C04 changes the worksite to the ship, where the next cutaway shows container handling and integration.",
+      "actions": [
+        "Select the C03 assembly bay",
+        "Highlight the robotic work cell",
+        "Trace the mock equipment layout",
+        "Record the floor-plan mapping"
+      ]
+    },
+    {
+      "number": 62,
+      "sourcePage": 123,
+      "family": "container-lab",
+      "title": "C04 at the ship",
+      "brief": "A crane holds the container above the ship. The neighboring floor plan and arm diagram place the handling operation in context.",
+      "transition": "C05 moves inside the container to show the telemetry and debugging stations that follow installation.",
+      "actions": [
+        "Select C04 on the ship map",
+        "Inspect the staged lift diagram",
+        "Advance the simulated move",
+        "Read the deck-position receipt"
+      ]
+    },
+    {
+      "number": 63,
+      "sourcePage": 125,
+      "family": "container-lab",
+      "title": "Inside the C05 container",
+      "brief": "The cutaway exposes monitors and workstations for telemetry and PixelARM debugging. The floor plan beside it shows how the stations fit.",
+      "transition": "The alternate C05 view steps back outside, locating that lab on the ship and listing its verification tasks.",
+      "actions": [
+        "Enter the C05 fixture",
+        "Choose a telemetry workstation",
+        "Inspect the simulated device readout",
+        "Record its station mapping"
+      ]
+    },
+    {
+      "number": 64,
+      "sourcePage": 127,
+      "family": "main-loop",
+      "title": "C05 in the larger installation",
+      "brief": "The shipboard view connects the C05 floor plan to a container on deck. Verification and budget panels sit below the installation.",
+      "transition": "The coordinate atlas widens the frame again, giving several container rooms a common spatial reference.",
+      "actions": [
+        "Select C05 on the deck",
+        "Inspect its floor-plan link",
+        "Compare synthetic budget and verification",
+        "Record the installation fixture result"
+      ]
+    },
+    {
+      "number": 65,
+      "sourcePage": 129,
+      "family": "container-lab",
+      "title": "Rooms on a coordinate map",
+      "brief": "The atlas places a selected room above a stack of color-coded containers. Coordinate expressions and room details sit beside the stack.",
+      "transition": "The kinematics panel uses coordinates to describe a moving point and its trajectory.",
+      "actions": [
+        "Select a fictional atlas room",
+        "Inspect its listed coordinates",
+        "Switch to the neighboring level",
+        "Verify the room mapping"
+      ]
+    },
+    {
+      "number": 66,
+      "sourcePage": 131,
+      "family": "mathematics",
+      "title": "A trajectory on the plane",
+      "brief": "The main graph plots a moving point and a curved trajectory. Smaller plots below show how quantities vary through the turn.",
+      "transition": "Turn 14 keeps the mathematical workspace and changes the question to how different encodings compare.",
+      "actions": [
+        "Select a trajectory case",
+        "Advance the sample point",
+        "Inspect the graph and toy readings",
+        "Check the endpoint"
+      ]
+    },
+    {
+      "number": 67,
+      "sourcePage": 133,
+      "family": "mathematics",
+      "title": "Comparing mathematical encodings",
+      "brief": "Turn 14 places alternative representations side by side, then records their comparison in a summary and execution log.",
+      "transition": "Turn 16 uses its mathematical panels to track convergence toward a global minimum.",
+      "actions": [
+        "Choose two synthetic encodings",
+        "Run the fixture comparison",
+        "Inspect the output difference",
+        "Record whether they agree"
+      ]
+    },
+    {
+      "number": 68,
+      "sourcePage": 135,
+      "family": "mathematics",
+      "title": "The global minimum",
+      "brief": "Turn 16 pairs an optimization surface with key metrics and a verification table. The turn records whether the search reached its target.",
+      "transition": "Turn 17 asks which transformations preserve the properties being checked.",
+      "actions": [
+        "Select the sample cost surface",
+        "Advance the search point",
+        "Compare against the fixture target",
+        "Record the minimum check"
+      ]
+    },
+    {
+      "number": 69,
+      "sourcePage": 137,
+      "family": "mathematics",
+      "title": "Transformations and verification",
+      "brief": "Turn 17 lists transformations alongside invariant checks. A verification record captures the outcome of this mathematical turn.",
+      "transition": "MetaGame also records a turn with cards, but its board uses an entity’s functions to propose new products.",
+      "actions": [
+        "Choose a transformation",
+        "Apply it to a toy value",
+        "Compare the invariant before and after",
+        "Record verification"
+      ]
+    },
+    {
+      "number": 70,
+      "sourcePage": 139,
+      "family": "metagame",
+      "title": "The Planner’s product cards",
+      "brief": "Turn Thirteen displays the Planner entity beside new product cards. A functional mapping underneath links its capabilities to the board.",
+      "transition": "Turn XVIII changes that rule by splitting one entity into two before any product cards are drawn.",
+      "actions": [
+        "Select the Planner card",
+        "Inspect its example capabilities",
+        "Place a mock product on the board",
+        "Record the turn"
+      ]
+    },
+    {
+      "number": 71,
+      "sourcePage": 141,
+      "family": "metagame",
+      "title": "An entity splits in two",
+      "brief": "The center panel splits E5 into E5a and E5b, labeled Composer and Styler. The turn summary records the change to the deck.",
+      "transition": "Turn XIX draws E5a and shows which products its functions can generate.",
+      "actions": [
+        "Select the E5 card",
+        "Preview the Composer and Styler split",
+        "Apply the scripted deck change",
+        "Inspect the new card inventory"
+      ]
+    },
+    {
+      "number": 72,
+      "sourcePage": 143,
+      "family": "metagame",
+      "title": "Products scheduled for the next turn",
+      "brief": "Turn XIX draws E5a, maps its functions, and lists five scheduled products. The current board distinguishes the draw from what comes next.",
+      "transition": "The OWL scene catalog also organizes possibilities into named entries, this time as adventures within a world.",
+      "actions": [
+        "Draw E5a in the fixture",
+        "Inspect its functional mapping",
+        "Stage the example follow-up products",
+        "Record the next turn queue"
+      ]
+    },
+    {
+      "number": 73,
+      "sourcePage": 145,
+      "family": "owl",
+      "title": "Nine adventures in three worlds",
+      "brief": "Each column follows three adventures in one setting. The Clockwork Orchard fills the left column, while the Submerged Cathedral occupies the center.",
+      "transition": "The larger OWL catalog expands that browsing pattern into a numbered index of worlds and scenes.",
+      "actions": [
+        "Choose a fictional world",
+        "Open an adventure card",
+        "Switch to a second route",
+        "Record the selected scene"
+      ]
+    },
+    {
+      "number": 74,
+      "sourcePage": 147,
+      "family": "owl",
+      "title": "An index of worlds",
+      "brief": "The numbered OWL entries combine landscape images with short scene descriptions. A reader can scan many possible destinations on one sheet.",
+      "transition": "FM-Lab uses the same comic format to follow one team through a sequence of platform milestones.",
+      "actions": [
+        "Choose a numbered scene range",
+        "Filter fictional worlds",
+        "Open a scene summary",
+        "Check selected index and route"
+      ]
+    },
+    {
+      "number": 75,
+      "sourcePage": 149,
+      "family": "fm-lab",
+      "title": "FM-Lab beyond the lab",
+      "brief": "A network map and real-world-use panel follow the release checklist. Later panels put the user community and new services on the roadmap.",
+      "transition": "The next strip picks up the fieldwork with an illustrated field test and example results.",
+      "actions": [
+        "Open the mock release checklist",
+        "Inspect the network and community panels",
+        "Stage a sample roadmap entry",
+        "Record the planning receipt"
+      ]
+    },
+    {
+      "number": 76,
+      "sourcePage": 151,
+      "family": "fm-lab",
+      "title": "FM-Lab v4 in the field",
+      "brief": "The comic follows the team from a platform release to a field test. Later panels show experiment results and a roadmap at the same scale as the team’s discussion.",
+      "transition": "The v4.2 installment revisits the roadmap with adoption figures, quality measures, and a v5 horizon.",
+      "actions": [
+        "Select the fictional field test",
+        "Compare before and after demo evidence",
+        "Inspect the illustrative results",
+        "Record the stated demo limits"
+      ]
+    },
+    {
+      "number": 77,
+      "sourcePage": 153,
+      "family": "fm-lab",
+      "title": "FM-Lab v4.2 and the v5 horizon",
+      "brief": "The closing storyboard places the proposed roadmap beside illustrative adoption and performance panels.",
+      "transition": "End of the PDF sequence. Revisit an earlier scene to compare prototypes.",
+      "actions": [
+        "Select the fictional release milestone",
+        "Review the demo and roadmap panels",
+        "Compare illustrative performance and adoption panels",
+        "Close the storyboard with a mock receipt"
+      ]
+    }
+  ]
+}
