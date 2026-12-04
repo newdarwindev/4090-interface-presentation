@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Play 77 browser-only mock interfaces adapted from the 4090 Rebuild PDF storyboard.">
+<title>4090 Rebuild · Interactive Walkthrough</title>
+<link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./walkthrough.css">
+<script type="module" src="./walkthrough.mjs"></script>
+</head>
+<body>
+<a class="skip" href="#scene-title">Skip to the active scene</a>
+<header class="topbar"><div><p class="kicker">4090 REBUILD</p><strong>Interactive Walkthrough</strong></div><nav aria-label="Related pages"><a href="./">Interface lab</a> · <a href="./artifacts.html">Artwork gallery</a></nav></header>
+<main class="tour">
+  <section class="intro" aria-labelledby="scene-title">
+    <p class="kicker" id="scene-index">Loading storyboard</p>
+    <h1 id="scene-title">Interactive walkthrough</h1>
+    <p id="scene-brief">The original PDF sequence, rebuilt as browser-only mock interfaces.</p>
+  </section>
+  <nav class="tour-nav panel" aria-label="Walkthrough navigation">
+    <div><label for="chapters">Jump to chapter</label><select id="chapters" disabled></select></div>
+    <div><label for="scenes">Jump to screen</label><select id="scenes" disabled></select></div>
+    <div class="controls"><button id="previous" type="button" disabled>← Previous</button><button id="next" type="button" disabled>Next screen →</button></div>
+  </nav>
+  <div class="tour-grid">
+    <section class="panel tour-surface" aria-labelledby="simulation-title">
+      <div class="tour-surface-header"><div><p class="kicker">Working mockup</p><h2 id="simulation-title">Run the scene</h2></div><span class="badge">SIMULATION ONLY</span></div>
+      <div class="tour-case"><label for="case-input" id="case-label">Fixture input</label><select id="case-input" disabled></select></div>
+      <div id="stage-view"></div>
+      <div class="tour-progress"><label for="scene-progress">Fixture progress</label><progress id="scene-progress" max="4" value="0"></progress><p id="scene-status" role="status">Loading…</p></div>
+      <div class="controls"><button id="advance" type="button" disabled>Run next action</button><button id="reset" type="button" disabled>Reset this screen</button></div>
+    </section>
+    <aside class="panel tour-notes" aria-label="Source and sequence">
+      <p class="kicker">Storyboard notes</p>
+      <h2>What comes next</h2>
+      <p id="scene-transition"></p>
+      <a class="artifact-jump" id="next-link" href="./walkthrough.html">Next screen</a>
+      <hr>
+      <h3>Source &amp; fixture</h3>
+      <p id="source">Based on the 4090 Rebuild PDF.</p>
+      <a class="artifact-jump" id="family-link" href="./">Open the full fixture</a>
+      <div id="scene-art"></div>
+    </aside>
+  </div>
+  <footer>The walkthrough uses synthetic data and local state only. It does not connect to devices, accounts or services. Figures shown in artwork are illustrative.</footer>
+</main>
+</body>
+</html>
